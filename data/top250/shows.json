@@ -11,8 +11,8 @@
     "certificate": "TV-MA",
     "keywords": "cancer, chemistry, drug trade, drug, meth lab",
     "countriesOfOrigin": "US",
-    "meterRanking": "28",
-    "meterRankChange": "DOWN 3",
+    "meterRanking": "27",
+    "meterRankChange": "UP 1",
     "directors": "",
     "writers": "",
     "stars": "Bryan Cranston, Aaron Paul, Anna Gunn",
@@ -32,7 +32,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 2,
@@ -46,8 +46,8 @@
     "certificate": "TV-G",
     "keywords": "nature documentary, mountain, desert, island, nature",
     "countriesOfOrigin": "GB",
-    "meterRanking": "741",
-    "meterRankChange": "UP 21",
+    "meterRanking": "773",
+    "meterRankChange": "DOWN 32",
     "directors": "",
     "writers": "",
     "stars": "David Attenborough, Gordon Buchanan, Fredi Devas",
@@ -67,7 +67,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 3,
@@ -81,8 +81,8 @@
     "certificate": "TV-PG",
     "keywords": "animal, life, tv mini series, earth, nature",
     "countriesOfOrigin": "GB",
-    "meterRanking": "1144",
-    "meterRankChange": "DOWN 29",
+    "meterRanking": "1188",
+    "meterRankChange": "DOWN 44",
     "directors": "",
     "writers": "",
     "stars": "Sigourney Weaver, David Attenborough, Thomas Anguti Johnston",
@@ -102,7 +102,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 4,
@@ -116,8 +116,8 @@
     "certificate": "TV-MA",
     "keywords": "world war two soldier, netherlands, military, world war two, 20th century",
     "countriesOfOrigin": "GB",
-    "meterRanking": "82",
-    "meterRankChange": "UP 14",
+    "meterRanking": "97",
+    "meterRankChange": "DOWN 15",
     "directors": "",
     "writers": "",
     "stars": "Scott Grimes, Damian Lewis, Ron Livingston",
@@ -137,7 +137,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 5,
@@ -151,8 +151,8 @@
     "certificate": "TV-MA",
     "keywords": "chernobyl disaster, nuclear accident, based on true story, radiation, ukrainian soviet socialist republic",
     "countriesOfOrigin": "US",
-    "meterRanking": "180",
-    "meterRankChange": "DOWN 2",
+    "meterRanking": "172",
+    "meterRankChange": "UP 8",
     "directors": "",
     "writers": "",
     "stars": "Jared Harris, Jessie Buckley, Stellan Skarsg\u00e5rd",
@@ -172,7 +172,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 6,
@@ -186,8 +186,8 @@
     "certificate": "TV-Y7-FV",
     "keywords": "coming of age, spirit, genocide, martial arts, strong female character",
     "countriesOfOrigin": "US",
-    "meterRanking": "290",
-    "meterRankChange": "UP 10",
+    "meterRanking": "334",
+    "meterRankChange": "DOWN 44",
     "directors": "",
     "writers": "",
     "stars": "Dee Bradley Baker, Zach Tyler Eisen, Mae Whitman",
@@ -207,7 +207,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 7,
@@ -221,8 +221,8 @@
     "certificate": "TV-MA",
     "keywords": "baltimore maryland, drug trafficking, police department politics, corruption, urban decay",
     "countriesOfOrigin": "US",
-    "meterRanking": "80",
-    "meterRankChange": "DOWN 1",
+    "meterRanking": "79",
+    "meterRankChange": "UP 1",
     "directors": "",
     "writers": "",
     "stars": "Dominic West, Lance Reddick, Sonja Sohn",
@@ -242,7 +242,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 8,
@@ -256,8 +256,8 @@
     "certificate": "TV-MA",
     "keywords": "mafia, psychiatrist, italian american, violence, overweight mafioso",
     "countriesOfOrigin": "US",
-    "meterRanking": "46",
-    "meterRankChange": "DOWN 4",
+    "meterRanking": "47",
+    "meterRankChange": "DOWN 1",
     "directors": "",
     "writers": "",
     "stars": "James Gandolfini, Lorraine Bracco, Edie Falco",
@@ -277,7 +277,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 9,
@@ -291,8 +291,8 @@
     "certificate": "TV-G",
     "keywords": "sequel, numbered sequel, nature, nature documentary, marine biology",
     "countriesOfOrigin": "GB",
-    "meterRanking": "1756",
-    "meterRankChange": "DOWN 151",
+    "meterRanking": "2036",
+    "meterRankChange": "DOWN 280",
     "directors": "",
     "writers": "",
     "stars": "David Attenborough, Peter Drost, Roger Horrocks",
@@ -312,7 +312,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 10,
@@ -326,8 +326,8 @@
     "certificate": "TV-PG",
     "keywords": "cosmology, astronomy, science and technology documentary, universe, science",
     "countriesOfOrigin": "US",
-    "meterRanking": "1091",
-    "meterRankChange": "DOWN 94",
+    "meterRanking": "1055",
+    "meterRankChange": "UP 36",
     "directors": "",
     "writers": "",
     "stars": "Neil deGrasse Tyson, Carl Sagan, Christopher Emerson",
@@ -347,7 +347,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 11,
@@ -361,8 +361,8 @@
     "certificate": "TV-PG",
     "keywords": "scientific philosophy, lightyear, educational, unidentified flying object, venus",
     "countriesOfOrigin": "US",
-    "meterRanking": "1891",
-    "meterRankChange": "UP 133",
+    "meterRanking": "2139",
+    "meterRankChange": "DOWN 248",
     "directors": "",
     "writers": "",
     "stars": "Carl Sagan, Jarom\u00edr Hanzl\u00edk, Jonathan Fahn",
@@ -382,7 +382,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 12,
@@ -396,8 +396,8 @@
     "certificate": "TV-PG",
     "keywords": "nature documentary, zoology, biology, nature, jungle",
     "countriesOfOrigin": "US",
-    "meterRanking": "1636",
-    "meterRankChange": "DOWN 35",
+    "meterRanking": "1923",
+    "meterRankChange": "DOWN 287",
     "directors": "",
     "writers": "",
     "stars": "David Attenborough",
@@ -417,7 +417,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 13,
@@ -431,7 +431,7 @@
     "certificate": "TV-MA",
     "keywords": "based on novel, politics, nudity, dragon, incest",
     "countriesOfOrigin": "US",
-    "meterRanking": "21",
+    "meterRanking": "20",
     "meterRankChange": "UP 1",
     "directors": "",
     "writers": "",
@@ -452,7 +452,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 14,
@@ -466,8 +466,8 @@
     "certificate": "TV-Y",
     "keywords": "blue heeler dog, family life, anthropomorphic dog, dog, sister sister relationship",
     "countriesOfOrigin": "AU",
-    "meterRanking": "609",
-    "meterRankChange": "UP 33",
+    "meterRanking": "740",
+    "meterRankChange": "DOWN 131",
     "directors": "",
     "writers": "",
     "stars": "David McCormack, Melanie Zanetti, Brad Elliott",
@@ -487,7 +487,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 15,
@@ -501,8 +501,8 @@
     "certificate": "TV-PG",
     "keywords": "world war two, war propaganda, military alliance, soldier, military operation",
     "countriesOfOrigin": "GB",
-    "meterRanking": "1587",
-    "meterRankChange": "UP 369",
+    "meterRanking": "1791",
+    "meterRankChange": "DOWN 204",
     "directors": "",
     "writers": "",
     "stars": "Laurence Olivier, Averell Harriman, Albert Speer",
@@ -522,7 +522,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 16,
@@ -537,7 +537,7 @@
     "keywords": "anime, giant, man eating monster, based on manga, titan",
     "countriesOfOrigin": "JP",
     "meterRanking": "43",
-    "meterRankChange": "UP 4",
+    "meterRankChange": "FLAT 0",
     "directors": "",
     "writers": "",
     "stars": "Jessie James Grelle, Bryce Papenbrook, Trina Nishimura",
@@ -557,7 +557,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 17,
@@ -571,8 +571,8 @@
     "certificate": "TV-14",
     "keywords": "alchemy, loss of limb, genocide, brother brother relationship, steampunk",
     "countriesOfOrigin": "JP",
-    "meterRanking": "321",
-    "meterRankChange": "UP 23",
+    "meterRanking": "314",
+    "meterRankChange": "UP 7",
     "directors": "",
     "writers": "",
     "stars": "Kent Williams, Iemasa Kayumi, Romi Park",
@@ -592,7 +592,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 18,
@@ -606,8 +606,8 @@
     "certificate": "TV-G",
     "keywords": "elephant, vulture, bear, monkey, dead animal",
     "countriesOfOrigin": "GB",
-    "meterRanking": "1973",
-    "meterRankChange": "DOWN 160",
+    "meterRanking": "2685",
+    "meterRankChange": "DOWN 712",
     "directors": "",
     "writers": "",
     "stars": "Oprah Winfrey, David Attenborough, Doug Allan",
@@ -627,7 +627,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 19,
@@ -641,8 +641,8 @@
     "certificate": "TV-MA",
     "keywords": "nba, espn, reference to michael jordan, reference to chicago bulls, reference to phil jackson",
     "countriesOfOrigin": "US",
-    "meterRanking": "1028",
-    "meterRankChange": "UP 67",
+    "meterRanking": "1191",
+    "meterRankChange": "DOWN 163",
     "directors": "",
     "writers": "",
     "stars": "Michael Jordan, Phil Jackson, Scottie Pippen",
@@ -662,7 +662,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 20,
@@ -676,8 +676,8 @@
     "certificate": "TV-PG",
     "keywords": "famous opening theme, series title spoken by narrator, surprise ending, paranormal phenomenon, hosted television series",
     "countriesOfOrigin": "US",
-    "meterRanking": "264",
-    "meterRankChange": "DOWN 17",
+    "meterRanking": "229",
+    "meterRankChange": "UP 35",
     "directors": "",
     "writers": "",
     "stars": "Rod Serling, Robert McCord, Jay Overholts",
@@ -697,7 +697,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 21,
@@ -711,8 +711,8 @@
     "certificate": "TV-MA",
     "keywords": "vietnam war, american history, vietnamese history, civil war, vietnam",
     "countriesOfOrigin": "US",
-    "meterRanking": "1348",
-    "meterRankChange": "UP 25",
+    "meterRanking": "1440",
+    "meterRankChange": "DOWN 92",
     "directors": "",
     "writers": "",
     "stars": "Peter Coyote, Le Duan, James Willbanks",
@@ -732,7 +732,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 22,
@@ -746,8 +746,8 @@
     "certificate": "TV-MA",
     "keywords": "scientist, grandfather grandson relationship, monster, multiverse, nihilism",
     "countriesOfOrigin": "US",
-    "meterRanking": "159",
-    "meterRankChange": "DOWN 3",
+    "meterRanking": "154",
+    "meterRankChange": "UP 5",
     "directors": "",
     "writers": "",
     "stars": "Chris Parnell, Spencer Grammer, Sarah Chalke",
@@ -767,7 +767,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 23,
@@ -781,8 +781,8 @@
     "certificate": "TV-MA",
     "keywords": "lawyer, organized crime, criminal lawyer, drug trade, spin off",
     "countriesOfOrigin": "US",
-    "meterRanking": "68",
-    "meterRankChange": "UP 2",
+    "meterRanking": "80",
+    "meterRankChange": "DOWN 12",
     "directors": "",
     "writers": "",
     "stars": "Bob Odenkirk, Rhea Seehorn, Jonathan Banks",
@@ -802,7 +802,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 24,
@@ -816,8 +816,8 @@
     "certificate": "TV-14",
     "keywords": "detective, friendship, murder, modernized setting, genius",
     "countriesOfOrigin": "GB",
-    "meterRanking": "203",
-    "meterRankChange": "UP 10",
+    "meterRanking": "219",
+    "meterRankChange": "DOWN 16",
     "directors": "",
     "writers": "",
     "stars": "Benedict Cumberbatch, Martin Freeman, Una Stubbs",
@@ -837,7 +837,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 25,
@@ -851,8 +851,8 @@
     "certificate": "TV-PG",
     "keywords": "based on comic book, batman character, dc animated universe, neo noir, urban decay",
     "countriesOfOrigin": "US",
-    "meterRanking": "709",
-    "meterRankChange": "DOWN 7",
+    "meterRanking": "687",
+    "meterRankChange": "UP 22",
     "directors": "",
     "writers": "",
     "stars": "Kevin Conroy, Loren Lester, Efrem Zimbalist Jr.",
@@ -872,7 +872,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 26,
@@ -886,7 +886,7 @@
     "certificate": "TV-14",
     "keywords": "mockumentary, office, office romance, employer employee relationship, job",
     "countriesOfOrigin": "US",
-    "meterRanking": "71",
+    "meterRanking": "77",
     "meterRankChange": "DOWN 6",
     "directors": "",
     "writers": "",
@@ -907,7 +907,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 27,
@@ -921,8 +921,8 @@
     "certificate": "TV-14",
     "keywords": "based on video game, league of legends, arcane, cgi animation, 3d animation",
     "countriesOfOrigin": "US",
-    "meterRanking": "287",
-    "meterRankChange": "UP 8",
+    "meterRanking": "304",
+    "meterRankChange": "DOWN 17",
     "directors": "",
     "writers": "",
     "stars": "Kevin Alejandro, Hailee Steinfeld, Ella Purnell",
@@ -942,7 +942,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 28,
@@ -956,8 +956,8 @@
     "certificate": "TV-G",
     "keywords": "ocean, david attenborough, underwater footage, docuseries documentary, tv mini series",
     "countriesOfOrigin": "GB",
-    "meterRanking": "2330",
-    "meterRankChange": "DOWN 146",
+    "meterRanking": "2686",
+    "meterRankChange": "DOWN 356",
     "directors": "",
     "writers": "",
     "stars": "David Attenborough, Pierce Brosnan, Peter Scoones",
@@ -977,7 +977,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 29,
@@ -991,8 +991,8 @@
     "certificate": "TV-PG",
     "keywords": "farm, england, farming, cotswolds, farmhand",
     "countriesOfOrigin": "GB",
-    "meterRanking": "769",
-    "meterRankChange": "UP 26",
+    "meterRanking": "762",
+    "meterRankChange": "UP 7",
     "directors": "",
     "writers": "",
     "stars": "Jeremy Clarkson, Kaleb Cooper, Charlie Ireland",
@@ -1012,7 +1012,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 30,
@@ -1026,8 +1026,8 @@
     "certificate": "TV-14",
     "keywords": "friendship, shounen, training, based on manga, fight",
     "countriesOfOrigin": "JP",
-    "meterRanking": "278",
-    "meterRankChange": "UP 44",
+    "meterRanking": "298",
+    "meterRankChange": "DOWN 20",
     "directors": "",
     "writers": "",
     "stars": "Issei Futamata, Megumi Han, Cristina Valenzuela",
@@ -1047,7 +1047,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 31,
@@ -1061,8 +1061,8 @@
     "certificate": "TV-14",
     "keywords": "1980s, stock exchange, brother brother relationship, financial fraud, bombay stock exchange",
     "countriesOfOrigin": "IN",
-    "meterRanking": "982",
-    "meterRankChange": "UP 37",
+    "meterRanking": "1058",
+    "meterRankChange": "DOWN 76",
     "directors": "",
     "writers": "",
     "stars": "Pratik Gandhi, Shreya Dhanwanthary, Hemant Kher",
@@ -1082,7 +1082,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 32,
@@ -1096,8 +1096,8 @@
     "certificate": "TV-PG",
     "keywords": "freezing, freeze, ice, northwest territories, wildlife",
     "countriesOfOrigin": "GB",
-    "meterRanking": "3590",
-    "meterRankChange": "DOWN 813",
+    "meterRanking": "4131",
+    "meterRankChange": "DOWN 541",
     "directors": "",
     "writers": "",
     "stars": "David Attenborough, Alec Baldwin, Chadden Hunter",
@@ -1117,7 +1117,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 33,
@@ -1131,8 +1131,8 @@
     "certificate": "TV-PG",
     "keywords": "world war two veteran, cockney, 1980s, british comedy, working class",
     "countriesOfOrigin": "GB",
-    "meterRanking": "834",
-    "meterRankChange": "UP 126",
+    "meterRanking": "601",
+    "meterRankChange": "UP 233",
     "directors": "",
     "writers": "",
     "stars": "David Jason, Nicholas Lyndhurst, Roger Lloyd Pack",
@@ -1152,7 +1152,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 34,
@@ -1166,8 +1166,8 @@
     "certificate": "TV-PG",
     "keywords": "astronomical object in title, social documentary, travel documentary, urban setting, nature documentary",
     "countriesOfOrigin": "GB",
-    "meterRanking": "2926",
-    "meterRankChange": "UP 777",
+    "meterRanking": "4216",
+    "meterRankChange": "DOWN 1290",
     "directors": "",
     "writers": "",
     "stars": "John Hurt, Roger Munns",
@@ -1187,7 +1187,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 35,
@@ -1201,8 +1201,8 @@
     "certificate": "TV-14",
     "keywords": "man wears eyeglasses, liverpool england, george harrison character, ringo starr character, paul mccartney character",
     "countriesOfOrigin": "GB",
-    "meterRanking": "2232",
-    "meterRankChange": "UP 236",
+    "meterRanking": "3369",
+    "meterRankChange": "DOWN 1137",
     "directors": "",
     "writers": "",
     "stars": "John Lennon, Paul McCartney, George Harrison",
@@ -1222,7 +1222,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 36,
@@ -1236,8 +1236,8 @@
     "certificate": "TV-14",
     "keywords": "american politics, warfare, military operation, civil war, 1860s",
     "countriesOfOrigin": "US",
-    "meterRanking": "2136",
-    "meterRankChange": "DOWN 56",
+    "meterRanking": "1931",
+    "meterRankChange": "UP 205",
     "directors": "",
     "writers": "",
     "stars": "David McCullough, Sam Waterston, Julie Harris",
@@ -1257,7 +1257,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 37,
@@ -1271,8 +1271,8 @@
     "certificate": "TV-MA",
     "keywords": "dexter universe, serial killer crime, psychological drama, psychological thriller, dark comedy",
     "countriesOfOrigin": "US",
-    "meterRanking": "6",
-    "meterRankChange": "DOWN 2",
+    "meterRanking": "5",
+    "meterRankChange": "UP 1",
     "directors": "",
     "writers": "",
     "stars": "Michael C. Hall, Uma Thurman, Jack Alcott",
@@ -1292,7 +1292,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 38,
@@ -1306,8 +1306,8 @@
     "certificate": "TV-Y7",
     "keywords": "tourist trap, dimension, polydactyly, fictional town, summer vacation",
     "countriesOfOrigin": "US",
-    "meterRanking": "556",
-    "meterRankChange": "DOWN 14",
+    "meterRanking": "572",
+    "meterRankChange": "DOWN 16",
     "directors": "",
     "writers": "",
     "stars": "Jason Ritter, Alex Hirsch, Kristen Schaal",
@@ -1327,7 +1327,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 39,
@@ -1341,8 +1341,8 @@
     "certificate": "TV-MA",
     "keywords": "medical drama, emergency room, doctor, hospital, autism",
     "countriesOfOrigin": "US",
-    "meterRanking": "53",
-    "meterRankChange": "UP 9",
+    "meterRanking": "59",
+    "meterRankChange": "DOWN 6",
     "directors": "",
     "writers": "",
     "stars": "Noah Wyle, Patrick Ball, Katherine LaNasa",
@@ -1356,13 +1356,13 @@
     "soundMix": "Dolby Digital",
     "aspectRatio": "1.78 : 1",
     "color": "Color",
-    "awardWins": 63,
-    "awardNominations": 107,
+    "awardWins": 69,
+    "awardNominations": 111,
     "titleType": "TV Series",
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 40,
@@ -1376,8 +1376,8 @@
     "certificate": "TV-14",
     "keywords": "future, cult tv, outer space, single season tv series, one word series title",
     "countriesOfOrigin": "US",
-    "meterRanking": "462",
-    "meterRankChange": "UP 65",
+    "meterRanking": "522",
+    "meterRankChange": "DOWN 60",
     "directors": "",
     "writers": "",
     "stars": "Nathan Fillion, Gina Torres, Alan Tudyk",
@@ -1397,7 +1397,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 41,
@@ -1411,8 +1411,8 @@
     "certificate": "",
     "keywords": "friendship, buddy comedy, dark comedy, absurd comedy",
     "countriesOfOrigin": "TR",
-    "meterRanking": "879",
-    "meterRankChange": "UP 40",
+    "meterRanking": "986",
+    "meterRankChange": "DOWN 107",
     "directors": "",
     "writers": "",
     "stars": "Feyyaz Yi\u011fit, K\u0131van\u00e7 K\u0131l\u0131n\u00e7, Ahmet K\u00fcr\u015fat \u00d6\u00e7alan",
@@ -1432,7 +1432,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 42,
@@ -1446,8 +1446,8 @@
     "certificate": "TV-14",
     "keywords": "battle of wits, anti hero, arrogance, child prodigy, villain as protagonist",
     "countriesOfOrigin": "JP",
-    "meterRanking": "348",
-    "meterRankChange": "DOWN 7",
+    "meterRanking": "365",
+    "meterRankChange": "DOWN 17",
     "directors": "",
     "writers": "",
     "stars": "Mamoru Miyano, Brad Swaile, Vincent Tong",
@@ -1467,7 +1467,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 43,
@@ -1481,8 +1481,8 @@
     "certificate": "TV-14",
     "keywords": "game, comedian, challenge, task, host",
     "countriesOfOrigin": "GB",
-    "meterRanking": "514",
-    "meterRankChange": "DOWN 9",
+    "meterRanking": "536",
+    "meterRankChange": "DOWN 22",
     "directors": "",
     "writers": "",
     "stars": "Greg Davies, Alex Horne, Ed Gamble",
@@ -1502,7 +1502,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 44,
@@ -1516,8 +1516,8 @@
     "certificate": "TV-14",
     "keywords": "based on manga, magic, elf, shounen, journey",
     "countriesOfOrigin": "JP",
-    "meterRanking": "457",
-    "meterRankChange": "UP 13",
+    "meterRanking": "469",
+    "meterRankChange": "DOWN 12",
     "directors": "",
     "writers": "",
     "stars": "Atsumi Tanezaki, Kana Ichinose, Mallorie Rodak",
@@ -1531,13 +1531,13 @@
     "soundMix": "Dolby Digital",
     "aspectRatio": "1.78 : 1",
     "color": "Color",
-    "awardWins": 21,
+    "awardWins": 24,
     "awardNominations": 36,
     "titleType": "TV Series",
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 45,
@@ -1551,8 +1551,8 @@
     "certificate": "TV-14",
     "keywords": "reenactment, businessman, quirky comedy, 2010s, 21st century",
     "countriesOfOrigin": "US",
-    "meterRanking": "161",
-    "meterRankChange": "UP 114",
+    "meterRanking": "188",
+    "meterRankChange": "DOWN 27",
     "directors": "",
     "writers": "",
     "stars": "Nathan Fielder, Anthony Filosa, Salomon Flores",
@@ -1572,7 +1572,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 46,
@@ -1586,8 +1586,8 @@
     "certificate": "TV-MA",
     "keywords": "group, title based on song, british culture, british history, 20th century",
     "countriesOfOrigin": "GB",
-    "meterRanking": "1784",
-    "meterRankChange": "UP 123",
+    "meterRanking": "2668",
+    "meterRankChange": "DOWN 884",
     "directors": "",
     "writers": "",
     "stars": "The Beatles, John Lennon, Paul McCartney",
@@ -1607,7 +1607,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 47,
@@ -1621,8 +1621,8 @@
     "certificate": "TV-14",
     "keywords": "bounty hunter, dark past, jazz music, hacker, spaceship",
     "countriesOfOrigin": "JP",
-    "meterRanking": "717",
-    "meterRankChange": "DOWN 60",
+    "meterRanking": "713",
+    "meterRankChange": "UP 4",
     "directors": "",
     "writers": "",
     "stars": "Koichi Yamadera, Unsho Ishizuka, Megumi Hayashibara",
@@ -1642,7 +1642,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 48,
@@ -1656,8 +1656,8 @@
     "certificate": "TV-PG",
     "keywords": "new york yankees, balding man, dating, new york city, everyday life",
     "countriesOfOrigin": "US",
-    "meterRanking": "162",
-    "meterRankChange": "UP 41",
+    "meterRanking": "177",
+    "meterRankChange": "DOWN 15",
     "directors": "",
     "writers": "",
     "stars": "Jerry Seinfeld, Julia Louis-Dreyfus, Michael Richards",
@@ -1677,7 +1677,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 49,
@@ -1691,8 +1691,8 @@
     "certificate": "TV-MA",
     "keywords": "murder, police investigation, police detective, southern gothic, louisiana",
     "countriesOfOrigin": "US",
-    "meterRanking": "66",
-    "meterRankChange": "UP 12",
+    "meterRanking": "94",
+    "meterRankChange": "DOWN 28",
     "directors": "",
     "writers": "",
     "stars": "Vince Vaughn, Colin Farrell, Rachel McAdams",
@@ -1712,7 +1712,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 50,
@@ -1726,8 +1726,8 @@
     "certificate": "TV-MA",
     "keywords": "ten commandments, morality, tv mini series, old testament, cuckolded husband",
     "countriesOfOrigin": "PL",
-    "meterRanking": "1032",
-    "meterRankChange": "UP 110",
+    "meterRanking": "993",
+    "meterRankChange": "UP 39",
     "directors": "",
     "writers": "",
     "stars": "Artur Barcis, Olgierd \u0141ukaszewicz, Krystyna Janda",
@@ -1747,7 +1747,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 51,
@@ -1761,8 +1761,8 @@
     "certificate": "TV-MA",
     "keywords": "military and war documentary, cannon fodder, institutional brutality, carnage, mass murder",
     "countriesOfOrigin": "FR",
-    "meterRanking": "3005",
-    "meterRankChange": "UP 105",
+    "meterRanking": "2426",
+    "meterRankChange": "UP 579",
     "directors": "",
     "writers": "",
     "stars": "Mathieu Kassovitz, Martin Sheen, Adolf Hitler",
@@ -1782,7 +1782,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 52,
@@ -1796,8 +1796,8 @@
     "certificate": "TV-MA",
     "keywords": "dark comedy, police officer, female police officer, minnesota, based on film",
     "countriesOfOrigin": "US",
-    "meterRanking": "92",
-    "meterRankChange": "UP 2",
+    "meterRanking": "91",
+    "meterRankChange": "UP 1",
     "directors": "",
     "writers": "",
     "stars": "Billy Bob Thornton, Martin Freeman, Allison Tolman",
@@ -1817,7 +1817,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 53,
@@ -1831,8 +1831,8 @@
     "certificate": "TV-14",
     "keywords": "pirate, one piece, monkey d. luffy character, quest, treasure",
     "countriesOfOrigin": "JP",
-    "meterRanking": "106",
-    "meterRankChange": "DOWN 4",
+    "meterRanking": "100",
+    "meterRankChange": "UP 6",
     "directors": "",
     "writers": "",
     "stars": "Mayumi Tanaka, Akemi Okamura, Kazuya Nakai",
@@ -1847,12 +1847,12 @@
     "aspectRatio": "",
     "color": "Color",
     "awardWins": 8,
-    "awardNominations": 21,
+    "awardNominations": 23,
     "titleType": "TV Series",
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 54,
@@ -1866,8 +1866,8 @@
     "certificate": "TV-PG",
     "keywords": "jungle, docuseries documentary, africa, nature documentary, nature",
     "countriesOfOrigin": "GB",
-    "meterRanking": "3753",
-    "meterRankChange": "DOWN 719",
+    "meterRanking": "3825",
+    "meterRankChange": "DOWN 72",
     "directors": "",
     "writers": "",
     "stars": "David Attenborough, Simon Blakeney, Matthew Wright",
@@ -1887,7 +1887,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 55,
@@ -1901,8 +1901,8 @@
     "certificate": "TV-14",
     "keywords": "dialogue driven, the white house washington d.c., american politician, political drama, president",
     "countriesOfOrigin": "US",
-    "meterRanking": "140",
-    "meterRankChange": "UP 32",
+    "meterRanking": "162",
+    "meterRankChange": "DOWN 22",
     "directors": "",
     "writers": "",
     "stars": "Martin Sheen, Rob Lowe, Allison Janney",
@@ -1916,13 +1916,13 @@
     "soundMix": "Dolby",
     "aspectRatio": "",
     "color": "Color",
-    "awardWins": 123,
+    "awardWins": 124,
     "awardNominations": 264,
     "titleType": "TV Series",
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 56,
@@ -1936,8 +1936,8 @@
     "certificate": "TV-14",
     "keywords": "poet, mother daughter relationship, restaurant, struggle over money, fishing boat",
     "countriesOfOrigin": "KR",
-    "meterRanking": "568",
-    "meterRankChange": "UP 16",
+    "meterRanking": "592",
+    "meterRankChange": "DOWN 24",
     "directors": "",
     "writers": "",
     "stars": "IU, Park Bo-gum, Moon So-ri",
@@ -1957,45 +1957,10 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 57,
-    "name": "The Chosen",
-    "IMDb Rating": 9.1,
-    "link": "https://www.imdb.com/title/tt5622316/",
-    "image": "https://m.media-amazon.com/images/M/MV5BN2I3NjBhYzAtY2RkMC00ZmYwLTkzNTctYzMwODI3YzY0NDJiXkEyXkFqcGc@._V1_.jpg",
-    "plot": "The Chosen is a historical drama based on the life of Jesus and those who knew him. Set against the backdrop of Roman oppression in first-century Israel, the series shares an authentic look at Jesus&apos; revolutionary life and teachings.",
-    "genres": "Biography, Drama, History",
-    "runtime": 0,
-    "certificate": "TV-PG",
-    "keywords": "new testament, bible, christianity, gospel, christian",
-    "countriesOfOrigin": "CA",
-    "meterRanking": "64",
-    "meterRankChange": "DOWN 4",
-    "directors": "",
-    "writers": "",
-    "stars": "Shahar Isaac, Elizabeth Tabish, Paras Patel",
-    "topCast": "Shahar Isaac, Elizabeth Tabish, Paras Patel, Noah James",
-    "budget": "",
-    "openingWeekendGross": "",
-    "lifetimeGross": "",
-    "worldwideGross": "USD 180,166",
-    "filmingLocations": "Weatherford, Texas, USA",
-    "spokenLanguages": "English",
-    "soundMix": "Stereo",
-    "aspectRatio": "16:9 HD, 2.00 : 1",
-    "color": "Color",
-    "awardWins": 7,
-    "awardNominations": 6,
-    "titleType": "TV Series",
-    "isSeries": true,
-    "isEpisode": false,
-    "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
-  },
-  {
-    "Rank": 58,
     "name": "Sahsiyet",
     "IMDb Rating": 8.9,
     "link": "https://www.imdb.com/title/tt7920978/",
@@ -2006,8 +1971,8 @@
     "certificate": "TV-MA",
     "keywords": "serial killer, rape, police, dead body, blood",
     "countriesOfOrigin": "TR",
-    "meterRanking": "1258",
-    "meterRankChange": "DOWN 28",
+    "meterRanking": "1296",
+    "meterRankChange": "DOWN 38",
     "directors": "",
     "writers": "",
     "stars": "Haluk Bilginer, \u015eebnem Bozoklu, Recep Usta",
@@ -2027,7 +1992,42 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
+  },
+  {
+    "Rank": 58,
+    "name": "The Chosen",
+    "IMDb Rating": 9.1,
+    "link": "https://www.imdb.com/title/tt5622316/",
+    "image": "https://m.media-amazon.com/images/M/MV5BN2I3NjBhYzAtY2RkMC00ZmYwLTkzNTctYzMwODI3YzY0NDJiXkEyXkFqcGc@._V1_.jpg",
+    "plot": "The Chosen is a historical drama based on the life of Jesus and those who knew him. Set against the backdrop of Roman oppression in first-century Israel, the series shares an authentic look at Jesus&apos; revolutionary life and teachings.",
+    "genres": "Biography, Drama, History",
+    "runtime": 0,
+    "certificate": "TV-PG",
+    "keywords": "new testament, bible, christianity, gospel, christian",
+    "countriesOfOrigin": "CA",
+    "meterRanking": "45",
+    "meterRankChange": "UP 19",
+    "directors": "",
+    "writers": "",
+    "stars": "Shahar Isaac, Elizabeth Tabish, Paras Patel",
+    "topCast": "Shahar Isaac, Elizabeth Tabish, Paras Patel, Noah James",
+    "budget": "",
+    "openingWeekendGross": "",
+    "lifetimeGross": "",
+    "worldwideGross": "USD 180,166",
+    "filmingLocations": "Weatherford, Texas, USA",
+    "spokenLanguages": "English",
+    "soundMix": "Stereo",
+    "aspectRatio": "16:9 HD, 2.00 : 1",
+    "color": "Color",
+    "awardWins": 7,
+    "awardNominations": 6,
+    "titleType": "TV Series",
+    "isSeries": true,
+    "isEpisode": false,
+    "isAdult": false,
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 59,
@@ -2041,8 +2041,8 @@
     "certificate": "TV-14",
     "keywords": "friendship, new york city, friend, boyfriend girlfriend relationship, famous opening theme",
     "countriesOfOrigin": "US",
-    "meterRanking": "83",
-    "meterRankChange": "DOWN 6",
+    "meterRanking": "98",
+    "meterRankChange": "DOWN 15",
     "directors": "",
     "writers": "",
     "stars": "Jennifer Aniston, Courteney Cox, Lisa Kudrow",
@@ -2056,13 +2056,13 @@
     "soundMix": "Stereo",
     "aspectRatio": "1.33 : 1, 4:3",
     "color": "Color",
-    "awardWins": 79,
+    "awardWins": 80,
     "awardNominations": 231,
     "titleType": "TV Series",
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 60,
@@ -2076,8 +2076,8 @@
     "certificate": "TV-MA",
     "keywords": "new york city, rape accusation, suffering, 14 year old, 1980s",
     "countriesOfOrigin": "US",
-    "meterRanking": "757",
-    "meterRankChange": "DOWN 35",
+    "meterRanking": "720",
+    "meterRankChange": "UP 37",
     "directors": "",
     "writers": "",
     "stars": "Asante Blackk, Caleel Harris, Ethan Herisse",
@@ -2097,7 +2097,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 61,
@@ -2111,8 +2111,8 @@
     "certificate": "TV-MA",
     "keywords": "irish pub, pub, homoerotic friendship, alcohol, gay",
     "countriesOfOrigin": "US",
-    "meterRanking": "149",
-    "meterRankChange": "DOWN 6",
+    "meterRanking": "109",
+    "meterRankChange": "UP 40",
     "directors": "",
     "writers": "",
     "stars": "Charlie Day, Glenn Howerton, Rob Mac",
@@ -2132,7 +2132,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 62,
@@ -2146,8 +2146,8 @@
     "certificate": "TV-MA",
     "keywords": "anime, mature animation, violence, gore, 11th century",
     "countriesOfOrigin": "JP",
-    "meterRanking": "285",
-    "meterRankChange": "UP 21",
+    "meterRanking": "302",
+    "meterRankChange": "DOWN 17",
     "directors": "",
     "writers": "",
     "stars": "Shinya Takahashi, Y\u00fbto Uemura, Mike Haimoto",
@@ -2167,7 +2167,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 63,
@@ -2181,8 +2181,8 @@
     "certificate": "TV-14",
     "keywords": "rural india, village politics, slice of life, village, gram panchayat",
     "countriesOfOrigin": "IN",
-    "meterRanking": "408",
-    "meterRankChange": "UP 376",
+    "meterRanking": "56",
+    "meterRankChange": "UP 352",
     "directors": "",
     "writers": "",
     "stars": "Jitendra Kumar, Raghubir Yadav, Chandan Roy",
@@ -2202,7 +2202,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 64,
@@ -2216,8 +2216,8 @@
     "certificate": "TV-14",
     "keywords": "urban adventure, based on manga, sequel, sequel to tv series, martial arts",
     "countriesOfOrigin": "JP",
-    "meterRanking": "293",
-    "meterRankChange": "DOWN 12",
+    "meterRanking": "336",
+    "meterRankChange": "DOWN 43",
     "directors": "",
     "writers": "",
     "stars": "Masakazu Morita, Johnny Yong Bosch, Fumiko Orikasa",
@@ -2232,12 +2232,12 @@
     "aspectRatio": "16:9 HD",
     "color": "Color",
     "awardWins": 2,
-    "awardNominations": 30,
+    "awardNominations": 33,
     "titleType": "TV Series",
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 65,
@@ -2251,8 +2251,8 @@
     "certificate": "TV-MA",
     "keywords": "business, media empire, wealth, dysfunctional family, betrayal",
     "countriesOfOrigin": "US",
-    "meterRanking": "96",
-    "meterRankChange": "UP 5",
+    "meterRanking": "102",
+    "meterRankChange": "DOWN 6",
     "directors": "",
     "writers": "",
     "stars": "Nicholas Braun, Brian Cox, Kieran Culkin",
@@ -2272,7 +2272,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 66,
@@ -2286,8 +2286,8 @@
     "certificate": "TV-MA",
     "keywords": "tvf, start up, entrepreneur, workplace drama, quirky comedy",
     "countriesOfOrigin": "IN",
-    "meterRanking": "2635",
-    "meterRankChange": "UP 404",
+    "meterRanking": "2243",
+    "meterRankChange": "UP 392",
     "directors": "",
     "writers": "",
     "stars": "Naveen Kasturia, Arunabh Kumar, Abhay Mahajan",
@@ -2307,7 +2307,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 67,
@@ -2321,8 +2321,8 @@
     "certificate": "TV-MA",
     "keywords": "sadness, dark comedy, depression, anthropomorphism, talking animal",
     "countriesOfOrigin": "US",
-    "meterRanking": "396",
-    "meterRankChange": "DOWN 31",
+    "meterRanking": "378",
+    "meterRankChange": "UP 18",
     "directors": "",
     "writers": "",
     "stars": "Will Arnett, Amy Sedaris, Alison Brie",
@@ -2342,7 +2342,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 68,
@@ -2356,8 +2356,8 @@
     "certificate": "TV-MA",
     "keywords": "news satire, late night talk show, 2010s, 2020s, 21st century",
     "countriesOfOrigin": "US",
-    "meterRanking": "2165",
-    "meterRankChange": "DOWN 661",
+    "meterRanking": "2024",
+    "meterRankChange": "UP 141",
     "directors": "",
     "writers": "",
     "stars": "John Oliver, David Kaye, Donald Trump",
@@ -2372,12 +2372,12 @@
     "aspectRatio": "16:9 HD",
     "color": "Color",
     "awardWins": 99,
-    "awardNominations": 137,
+    "awardNominations": 138,
     "titleType": "TV Series",
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 69,
@@ -2391,8 +2391,8 @@
     "certificate": "TV-MA",
     "keywords": "husband wife relationship, unlucky, bad luck, misperception, misconception",
     "countriesOfOrigin": "US",
-    "meterRanking": "346",
-    "meterRankChange": "UP 9",
+    "meterRanking": "323",
+    "meterRankChange": "UP 23",
     "directors": "",
     "writers": "",
     "stars": "Larry David, Cheryl Hines, Jeff Garlin",
@@ -2412,7 +2412,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 70,
@@ -2426,8 +2426,8 @@
     "certificate": "TV-MA",
     "keywords": "german submarine, nazi u boat, submarine crew, tv series version of movie, 20th century",
     "countriesOfOrigin": "XWG",
-    "meterRanking": "2416",
-    "meterRankChange": "UP 512",
+    "meterRanking": "2580",
+    "meterRankChange": "DOWN 164",
     "directors": "",
     "writers": "",
     "stars": "J\u00fcrgen Prochnow, Herbert Gr\u00f6nemeyer, Klaus Wennemann",
@@ -2447,7 +2447,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 71,
@@ -2461,8 +2461,8 @@
     "certificate": "TV-14",
     "keywords": "actor playing multiple roles, monty python, sketch comedy, surrealism, crossdressing",
     "countriesOfOrigin": "GB",
-    "meterRanking": "2452",
-    "meterRankChange": "DOWN 290",
+    "meterRanking": "2244",
+    "meterRankChange": "UP 208",
     "directors": "",
     "writers": "",
     "stars": "Graham Chapman, John Cleese, Terry Gilliam",
@@ -2482,7 +2482,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 72,
@@ -2496,8 +2496,8 @@
     "certificate": "TV-PG",
     "keywords": "class prejudice, snob, slapstick comedy, britcom, written by star",
     "countriesOfOrigin": "GB",
-    "meterRanking": "960",
-    "meterRankChange": "UP 254",
+    "meterRanking": "1317",
+    "meterRankChange": "DOWN 357",
     "directors": "",
     "writers": "",
     "stars": "John Cleese, Prunella Scales, Andrew Sachs",
@@ -2517,7 +2517,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 73,
@@ -2531,8 +2531,8 @@
     "certificate": "TV-PG",
     "keywords": "actor voicing multiple characters, antihero, cult favorite, friend, old man",
     "countriesOfOrigin": "JP",
-    "meterRanking": "933",
-    "meterRankChange": "DOWN 26",
+    "meterRanking": "937",
+    "meterRankChange": "DOWN 4",
     "directors": "",
     "writers": "",
     "stars": "Doc Harris, Christopher Sabat, Scott McNeil",
@@ -2552,7 +2552,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 74,
@@ -2566,8 +2566,8 @@
     "certificate": "",
     "keywords": "web series, middle class family, slice of life, family relationships, quirky comedy",
     "countriesOfOrigin": "IN",
-    "meterRanking": "2071",
-    "meterRankChange": "UP 185",
+    "meterRanking": "1544",
+    "meterRankChange": "UP 527",
     "directors": "",
     "writers": "",
     "stars": "Jameel Khan, Geetanjali Kulkarni, Harsh Mayar",
@@ -2587,7 +2587,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 75,
@@ -2601,8 +2601,8 @@
     "certificate": "TV-PG",
     "keywords": "world war one, 1910s, sequel, british army, captain",
     "countriesOfOrigin": "GB",
-    "meterRanking": "1847",
-    "meterRankChange": "UP 509",
+    "meterRanking": "2548",
+    "meterRankChange": "DOWN 701",
     "directors": "",
     "writers": "",
     "stars": "Rowan Atkinson, Tony Robinson, Stephen Fry",
@@ -2622,7 +2622,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 76,
@@ -2636,8 +2636,8 @@
     "certificate": "TV-PG",
     "keywords": "campy, shonen anime animation, martial arts action, famous opening theme, father son relationship",
     "countriesOfOrigin": "JP",
-    "meterRanking": "2107",
-    "meterRankChange": "UP 188",
+    "meterRanking": "1836",
+    "meterRankChange": "UP 271",
     "directors": "",
     "writers": "",
     "stars": "Masako Nozawa, Joji Yanami, Mayumi Tanaka",
@@ -2657,7 +2657,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 77,
@@ -2671,8 +2671,8 @@
     "certificate": "TV-MA",
     "keywords": "actor name in series title, two word series title, absurd comedy, television channel, tv program",
     "countriesOfOrigin": "US",
-    "meterRanking": "2564",
-    "meterRankChange": "UP 1011",
+    "meterRanking": "2637",
+    "meterRankChange": "DOWN 73",
     "directors": "",
     "writers": "",
     "stars": "Dave Chappelle, Donnell Rawlings, Neal Brennan",
@@ -2692,7 +2692,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 78,
@@ -2706,8 +2706,8 @@
     "certificate": "TV-14",
     "keywords": "chippewa michigan, 20th century, year 1980, year 1981, reference to william mckinley",
     "countriesOfOrigin": "US",
-    "meterRanking": "874",
-    "meterRankChange": "UP 2",
+    "meterRanking": "776",
+    "meterRankChange": "UP 98",
     "directors": "",
     "writers": "",
     "stars": "Linda Cardellini, John Francis Daley, James Franco",
@@ -2727,7 +2727,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 79,
@@ -2741,8 +2741,8 @@
     "certificate": "",
     "keywords": "year 1988, korean drama, kdrama, k drama, coming of age drama",
     "countriesOfOrigin": "KR",
-    "meterRanking": "1207",
-    "meterRankChange": "FLAT 0",
+    "meterRanking": "1283",
+    "meterRankChange": "DOWN 76",
     "directors": "",
     "writers": "",
     "stars": "Lee Hyeri, Park Bo-gum, Ryu Jun-yeol",
@@ -2762,7 +2762,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 80,
@@ -2776,8 +2776,8 @@
     "certificate": "TV-PG",
     "keywords": "character names as title, epic story, unforgettable love, first kiss in space, tragic ending",
     "countriesOfOrigin": "TR",
-    "meterRanking": "2667",
-    "meterRankChange": "UP 343",
+    "meterRanking": "3293",
+    "meterRankChange": "DOWN 626",
     "directors": "",
     "writers": "",
     "stars": "Ali Atay, Cengiz Bozkurt, Serkan Keskin",
@@ -2797,7 +2797,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 81,
@@ -2811,8 +2811,8 @@
     "certificate": "TV-PG",
     "keywords": "jane austen, tv mini series, class consciousness, matchmaking, opposites attract",
     "countriesOfOrigin": "GB",
-    "meterRanking": "628",
-    "meterRankChange": "UP 90",
+    "meterRanking": "75",
+    "meterRankChange": "UP 553",
     "directors": "",
     "writers": "",
     "stars": "Colin Firth, Jennifer Ehle, Alison Steadman",
@@ -2832,7 +2832,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 82,
@@ -2846,8 +2846,8 @@
     "certificate": "TV-MA",
     "keywords": "mysterious death, small town, murder, surrealism, cult tv",
     "countriesOfOrigin": "US",
-    "meterRanking": "170",
-    "meterRankChange": "DOWN 2",
+    "meterRanking": "173",
+    "meterRankChange": "DOWN 3",
     "directors": "",
     "writers": "",
     "stars": "Kyle MacLachlan, Michael Ontkean, M\u00e4dchen Amick",
@@ -2861,13 +2861,13 @@
     "soundMix": "Stereo, Dolby Surround 7.1",
     "aspectRatio": "1.33 : 1",
     "color": "Color",
-    "awardWins": 19,
+    "awardWins": 20,
     "awardNominations": 45,
     "titleType": "TV Series",
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 83,
@@ -2881,8 +2881,8 @@
     "certificate": "TV-MA",
     "keywords": "colombia, rape, based on true story, gangster, prostitute",
     "countriesOfOrigin": "US",
-    "meterRanking": "398",
-    "meterRankChange": "UP 19",
+    "meterRanking": "412",
+    "meterRankChange": "DOWN 14",
     "directors": "",
     "writers": "",
     "stars": "Pedro Pascal, Wagner Moura, Boyd Holbrook",
@@ -2902,7 +2902,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 84,
@@ -2914,10 +2914,10 @@
     "genres": "Biography, Drama, History",
     "runtime": 0,
     "certificate": "Not Rated",
-    "keywords": "roman emperor, roman empire, 1st century, sword and sandal action, roman empire politics",
+    "keywords": "roman emperor, roman empire, 1st century, roman empire politics, political intrigue",
     "countriesOfOrigin": "GB",
-    "meterRanking": "1538",
-    "meterRankChange": "UP 337",
+    "meterRanking": "1799",
+    "meterRankChange": "DOWN 261",
     "directors": "",
     "writers": "",
     "stars": "Derek Jacobi, John Hurt, Si\u00e2n Phillips",
@@ -2937,7 +2937,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 85,
@@ -2951,8 +2951,8 @@
     "certificate": "TV-MA",
     "keywords": "dark fantasy, sword fighting, cruelty, demon, duel",
     "countriesOfOrigin": "JP",
-    "meterRanking": "593",
-    "meterRankChange": "DOWN 13",
+    "meterRanking": "600",
+    "meterRankChange": "DOWN 7",
     "directors": "",
     "writers": "",
     "stars": "Marc Diraison, Nobutoshi Canna, Carrie Keranen",
@@ -2972,7 +2972,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 86,
@@ -2986,8 +2986,8 @@
     "certificate": "TV-MA",
     "keywords": "colorado, social satire, political humor, profanity, dysfunctional society",
     "countriesOfOrigin": "US",
-    "meterRanking": "57",
-    "meterRankChange": "UP 18",
+    "meterRanking": "88",
+    "meterRankChange": "DOWN 31",
     "directors": "",
     "writers": "",
     "stars": "Trey Parker, Matt Stone, Isaac Hayes",
@@ -3002,12 +3002,12 @@
     "aspectRatio": "1.33 : 1, 1.78 : 1",
     "color": "Color",
     "awardWins": 24,
-    "awardNominations": 105,
+    "awardNominations": 106,
     "titleType": "TV Series",
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 87,
@@ -3021,8 +3021,8 @@
     "certificate": "TV-14",
     "keywords": "web series, competition, engineering, iit jee, city in title",
     "countriesOfOrigin": "IN",
-    "meterRanking": "2118",
-    "meterRankChange": "UP 375",
+    "meterRanking": "1635",
+    "meterRankChange": "UP 483",
     "directors": "",
     "writers": "",
     "stars": "Mayur More, Jitendra Kumar, Ranjan Raj",
@@ -3042,7 +3042,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 88,
@@ -3056,8 +3056,8 @@
     "certificate": "TV-14",
     "keywords": "time travel, time loop, science, anime, microwave",
     "countriesOfOrigin": "JP",
-    "meterRanking": "683",
-    "meterRankChange": "DOWN 32",
+    "meterRanking": "639",
+    "meterRankChange": "UP 44",
     "directors": "",
     "writers": "",
     "stars": "Mamoru Miyano, Asami Imai, Kana Hanazawa",
@@ -3077,7 +3077,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 89,
@@ -3091,8 +3091,8 @@
     "certificate": "TV-14",
     "keywords": "infidelity, structural engineer, 2010s, slice of life, nice male lead",
     "countriesOfOrigin": "KR",
-    "meterRanking": "1407",
-    "meterRankChange": "DOWN 73",
+    "meterRanking": "1333",
+    "meterRankChange": "UP 74",
     "directors": "",
     "writers": "",
     "stars": "Lee Sun-kyun, IU, Lee Ji-ah",
@@ -3112,7 +3112,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 90,
@@ -3126,8 +3126,8 @@
     "certificate": "TV-PG",
     "keywords": "dark fantasy, folk horror, forest, brother brother relationship, child protagonist",
     "countriesOfOrigin": "US",
-    "meterRanking": "679",
-    "meterRankChange": "DOWN 55",
+    "meterRanking": "849",
+    "meterRankChange": "DOWN 170",
     "directors": "",
     "writers": "",
     "stars": "Elijah Wood, Collin Dean, Melanie Lynskey",
@@ -3147,7 +3147,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 91,
@@ -3161,8 +3161,8 @@
     "certificate": "TV-MA",
     "keywords": "anthology, dystopia, technology, dystopian future, dark satire",
     "countriesOfOrigin": "GB",
-    "meterRanking": "91",
-    "meterRankChange": "DOWN 4",
+    "meterRanking": "92",
+    "meterRankChange": "DOWN 1",
     "directors": "",
     "writers": "",
     "stars": "Anjana Vasan, Cristin Milioti, Jesse Plemons",
@@ -3177,12 +3177,12 @@
     "aspectRatio": "1.33 : 1",
     "color": "Color",
     "awardWins": 49,
-    "awardNominations": 186,
+    "awardNominations": 187,
     "titleType": "TV Series",
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 92,
@@ -3196,8 +3196,8 @@
     "certificate": "TV-MA",
     "keywords": "gangster, birmingham england, crime boss, 1920s, gang war",
     "countriesOfOrigin": "GB",
-    "meterRanking": "135",
-    "meterRankChange": "UP 5",
+    "meterRanking": "138",
+    "meterRankChange": "DOWN 3",
     "directors": "",
     "writers": "",
     "stars": "Cillian Murphy, Paul Anderson, Sophie Rundle",
@@ -3217,45 +3217,10 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 93,
-    "name": "Monster",
-    "IMDb Rating": 8.8,
-    "link": "https://www.imdb.com/title/tt0434706/",
-    "image": "https://m.media-amazon.com/images/M/MV5BYzU2MWQ5NGQtYmNlMC00ZjJkLWJmODItZDM5MDM3YmUyMWJkXkEyXkFqcGc@._V1_.jpg",
-    "plot": "Tenma, a brilliant neurosurgeon with a promising future, risks his career to save the life of a critically wounded young boy. The boy, now a charismatic young man, reappears 9 years later in the midst of a string of unusual serial...",
-    "genres": "Animation, Crime, Drama",
-    "runtime": 0,
-    "certificate": "TV-14",
-    "keywords": "nihilism, seinen anime animation, good versus evil, suicide, arson",
-    "countriesOfOrigin": "JP",
-    "meterRanking": "390",
-    "meterRankChange": "UP 9",
-    "directors": "",
-    "writers": "",
-    "stars": "Hidenobu Kiuchi, Liam O'Brien, Eiji Hanawa",
-    "topCast": "Hidenobu Kiuchi, Liam O'Brien, Eiji Hanawa, Mamiko Noto",
-    "budget": "",
-    "openingWeekendGross": "",
-    "lifetimeGross": "",
-    "worldwideGross": "",
-    "filmingLocations": "",
-    "spokenLanguages": "Japanese, English",
-    "soundMix": "Stereo",
-    "aspectRatio": "1.33 : 1",
-    "color": "Color",
-    "awardWins": 0,
-    "awardNominations": 0,
-    "titleType": "TV Series",
-    "isSeries": true,
-    "isEpisode": false,
-    "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
-  },
-  {
-    "Rank": 94,
     "name": "Six Feet Under",
     "IMDb Rating": 8.7,
     "link": "https://www.imdb.com/title/tt0248654/",
@@ -3266,8 +3231,8 @@
     "certificate": "TV-MA",
     "keywords": "funeral home, talking to the dead, female nudity, female full frontal nudity, female frontal nudity",
     "countriesOfOrigin": "US",
-    "meterRanking": "300",
-    "meterRankChange": "DOWN 2",
+    "meterRanking": "274",
+    "meterRankChange": "UP 26",
     "directors": "",
     "writers": "",
     "stars": "Peter Krause, Michael C. Hall, Frances Conroy",
@@ -3287,7 +3252,42 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
+  },
+  {
+    "Rank": 94,
+    "name": "Monster",
+    "IMDb Rating": 8.8,
+    "link": "https://www.imdb.com/title/tt0434706/",
+    "image": "https://m.media-amazon.com/images/M/MV5BYzU2MWQ5NGQtYmNlMC00ZjJkLWJmODItZDM5MDM3YmUyMWJkXkEyXkFqcGc@._V1_.jpg",
+    "plot": "Tenma, a brilliant neurosurgeon with a promising future, risks his career to save the life of a critically wounded young boy. The boy, now a charismatic young man, reappears 9 years later in the midst of a string of unusual serial...",
+    "genres": "Animation, Crime, Drama",
+    "runtime": 0,
+    "certificate": "TV-14",
+    "keywords": "nihilism, seinen anime animation, good versus evil, suicide, arson",
+    "countriesOfOrigin": "JP",
+    "meterRanking": "419",
+    "meterRankChange": "DOWN 29",
+    "directors": "",
+    "writers": "",
+    "stars": "Hidenobu Kiuchi, Liam O'Brien, Eiji Hanawa",
+    "topCast": "Hidenobu Kiuchi, Liam O'Brien, Eiji Hanawa, Mamiko Noto",
+    "budget": "",
+    "openingWeekendGross": "",
+    "lifetimeGross": "",
+    "worldwideGross": "",
+    "filmingLocations": "",
+    "spokenLanguages": "Japanese, English",
+    "soundMix": "Stereo",
+    "aspectRatio": "1.33 : 1",
+    "color": "Color",
+    "awardWins": 0,
+    "awardNominations": 0,
+    "titleType": "TV Series",
+    "isSeries": true,
+    "isEpisode": false,
+    "isAdult": false,
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 95,
@@ -3301,8 +3301,8 @@
     "certificate": "TV-MA",
     "keywords": "time travel, nuclear power plant, cave, small town, missing child",
     "countriesOfOrigin": "DE",
-    "meterRanking": "78",
-    "meterRankChange": "UP 43",
+    "meterRanking": "87",
+    "meterRankChange": "DOWN 9",
     "directors": "",
     "writers": "",
     "stars": "Louis Hofmann, Karoline Eichhorn, Lisa Vicari",
@@ -3322,7 +3322,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 96,
@@ -3336,8 +3336,8 @@
     "certificate": "TV-MA",
     "keywords": "soccer, strong female character, american abroad, american in england, ex husband ex wife relationship",
     "countriesOfOrigin": "US",
-    "meterRanking": "31",
-    "meterRankChange": "FLAT 0",
+    "meterRanking": "30",
+    "meterRankChange": "UP 1",
     "directors": "",
     "writers": "",
     "stars": "Jason Sudeikis, Hannah Waddingham, Jeremy Swift",
@@ -3352,12 +3352,12 @@
     "aspectRatio": "1.78 : 1",
     "color": "Color",
     "awardWins": 75,
-    "awardNominations": 215,
+    "awardNominations": 217,
     "titleType": "TV Series",
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 97,
@@ -3371,8 +3371,8 @@
     "certificate": "TV-PG",
     "keywords": "bleeding from eyes, battle, blood, bridge, brother brother relationship",
     "countriesOfOrigin": "JP",
-    "meterRanking": "402",
-    "meterRankChange": "DOWN 8",
+    "meterRanking": "392",
+    "meterRankChange": "UP 10",
     "directors": "",
     "writers": "",
     "stars": "Alexandre Cr\u00e9pet, Junko Takeuchi, Maile Flanagan",
@@ -3392,7 +3392,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 98,
@@ -3406,8 +3406,8 @@
     "certificate": "TV-MA",
     "keywords": "based on true story, roman empire, italy, italian history, rome italy",
     "countriesOfOrigin": "GB",
-    "meterRanking": "401",
-    "meterRankChange": "UP 55",
+    "meterRanking": "351",
+    "meterRankChange": "UP 50",
     "directors": "",
     "writers": "",
     "stars": "Kevin McKidd, Ray Stevenson, Polly Walker",
@@ -3427,7 +3427,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 99,
@@ -3441,8 +3441,8 @@
     "certificate": "TV-MA",
     "keywords": "male full frontal nudity, male rape, gay, prison, prison rape",
     "countriesOfOrigin": "US",
-    "meterRanking": "555",
-    "meterRankChange": "UP 45",
+    "meterRanking": "588",
+    "meterRankChange": "DOWN 33",
     "directors": "",
     "writers": "",
     "stars": "Ernie Hudson, Terry Kinney, J.K. Simmons",
@@ -3462,7 +3462,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 100,
@@ -3476,8 +3476,8 @@
     "certificate": "TV-14",
     "keywords": "motorsports sport, comedy talk show, satire comedy, road trip adventure, road trip comedy",
     "countriesOfOrigin": "GB",
-    "meterRanking": "1880",
-    "meterRankChange": "DOWN 289",
+    "meterRanking": "1748",
+    "meterRankChange": "UP 132",
     "directors": "",
     "writers": "",
     "stars": "Jeremy Clarkson, James May, Richard Hammond",
@@ -3497,7 +3497,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 101,
@@ -3511,8 +3511,8 @@
     "certificate": "TV-MA",
     "keywords": "based on comic book, superhero, adult animation, gore, image comics",
     "countriesOfOrigin": "US",
-    "meterRanking": "183",
-    "meterRankChange": "DOWN 37",
+    "meterRanking": "216",
+    "meterRankChange": "DOWN 33",
     "directors": "",
     "writers": "",
     "stars": "Steven Yeun, J.K. Simmons, Sandra Oh",
@@ -3532,7 +3532,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 102,
@@ -3546,8 +3546,8 @@
     "certificate": "TV-MA",
     "keywords": "corrupt cop, los angeles california, mayor, drugs, police corruption",
     "countriesOfOrigin": "US",
-    "meterRanking": "533",
-    "meterRankChange": "DOWN 7",
+    "meterRanking": "532",
+    "meterRankChange": "UP 1",
     "directors": "",
     "writers": "",
     "stars": "Michael Chiklis, Michael Jace, Jay Karnes",
@@ -3567,7 +3567,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 103,
@@ -3581,8 +3581,8 @@
     "certificate": "TV-PG",
     "keywords": "period drama, father daughter relationship, husband wife relationship, class differences, aristocracy",
     "countriesOfOrigin": "GB",
-    "meterRanking": "236",
-    "meterRankChange": "UP 7",
+    "meterRanking": "259",
+    "meterRankChange": "DOWN 23",
     "directors": "",
     "writers": "",
     "stars": "Hugh Bonneville, Phyllis Logan, Elizabeth McGovern",
@@ -3596,13 +3596,13 @@
     "soundMix": "Dolby Digital",
     "aspectRatio": "1.78 : 1, 16:9 HD",
     "color": "Color",
-    "awardWins": 61,
+    "awardWins": 62,
     "awardNominations": 231,
     "titleType": "TV Series",
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 104,
@@ -3616,8 +3616,8 @@
     "certificate": "TV-14",
     "keywords": "human in outer space, nuclear weapon, totalitarianism, prophecy, space opera",
     "countriesOfOrigin": "US",
-    "meterRanking": "404",
-    "meterRankChange": "DOWN 23",
+    "meterRanking": "380",
+    "meterRankChange": "UP 24",
     "directors": "",
     "writers": "",
     "stars": "Edward James Olmos, Mary McDonnell, Jamie Bamber",
@@ -3637,7 +3637,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 105,
@@ -3651,8 +3651,8 @@
     "certificate": "TV-PG",
     "keywords": "cult tv, star trek, space exploration, famous opening theme, space",
     "countriesOfOrigin": "US",
-    "meterRanking": "144",
-    "meterRankChange": "DOWN 9",
+    "meterRanking": "146",
+    "meterRankChange": "DOWN 2",
     "directors": "",
     "writers": "",
     "stars": "Patrick Stewart, Brent Spiner, Jonathan Frakes",
@@ -3666,13 +3666,13 @@
     "soundMix": "Dolby Stereo",
     "aspectRatio": "1.33 : 1",
     "color": "Color",
-    "awardWins": 40,
+    "awardWins": 41,
     "awardNominations": 62,
     "titleType": "TV Series",
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 106,
@@ -3686,8 +3686,8 @@
     "certificate": "TV-MA",
     "keywords": "dark comedy, sister sister relationship, female protagonist, british comedy, london england",
     "countriesOfOrigin": "GB",
-    "meterRanking": "319",
-    "meterRankChange": "DOWN 39",
+    "meterRanking": "300",
+    "meterRankChange": "UP 19",
     "directors": "",
     "writers": "",
     "stars": "Phoebe Waller-Bridge, Sian Clifford, Olivia Colman",
@@ -3707,7 +3707,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 107,
@@ -3757,7 +3757,7 @@
     "keywords": "advertising, 1960s, new york, drinking, chain smoking",
     "countriesOfOrigin": "US",
     "meterRanking": "119",
-    "meterRankChange": "DOWN 2",
+    "meterRankChange": "FLAT 0",
     "directors": "",
     "writers": "",
     "stars": "Jon Hamm, Elisabeth Moss, Vincent Kartheiser",
@@ -3771,13 +3771,13 @@
     "soundMix": "Stereo",
     "aspectRatio": "1.78 : 1",
     "color": "Color",
-    "awardWins": 168,
+    "awardWins": 170,
     "awardNominations": 450,
     "titleType": "TV Series",
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 109,
@@ -3791,8 +3791,8 @@
     "certificate": "TV-MA",
     "keywords": "cynicism, immaturity, british comedy, inner voice, cringe comedy",
     "countriesOfOrigin": "GB",
-    "meterRanking": "216",
-    "meterRankChange": "UP 608",
+    "meterRanking": "276",
+    "meterRankChange": "DOWN 60",
     "directors": "",
     "writers": "",
     "stars": "David Mitchell, Robert Webb, Matt King",
@@ -3812,45 +3812,10 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 110,
-    "name": "X-Men &apos;97",
-    "IMDb Rating": 8.7,
-    "link": "https://www.imdb.com/title/tt16026746/",
-    "image": "https://m.media-amazon.com/images/M/MV5BZDE0Zjk5OGYtZTk3OC00ZDZhLWE2NGQtNzc3NmJhNjljYzY5XkEyXkFqcGc@._V1_.jpg",
-    "plot": "A band of mutants use their uncanny gifts to protect a world that hates and fears them; they&apos;re challenged like never before, forced to face a dangerous and unexpected new future.",
-    "genres": "Animation, Action, Adventure",
-    "runtime": 0,
-    "certificate": "TV-14",
-    "keywords": "mutant, based on comic book, based on comic, x men, superhero",
-    "countriesOfOrigin": "US",
-    "meterRanking": "482",
-    "meterRankChange": "UP 245",
-    "directors": "",
-    "writers": "",
-    "stars": "Terri Douglas, Ray Chase, George Buza",
-    "topCast": "Terri Douglas, Ray Chase, George Buza, Ross Marquand",
-    "budget": "",
-    "openingWeekendGross": "",
-    "lifetimeGross": "",
-    "worldwideGross": "",
-    "filmingLocations": "Marvel Studios Animation - Burbank, California, USA",
-    "spokenLanguages": "English",
-    "soundMix": "Dolby Digital, Dolby Atmos",
-    "aspectRatio": "2.20 : 1",
-    "color": "",
-    "awardWins": 6,
-    "awardNominations": 16,
-    "titleType": "TV Series",
-    "isSeries": true,
-    "isEpisode": false,
-    "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
-  },
-  {
-    "Rank": 111,
     "name": "Still Game",
     "IMDb Rating": 8.9,
     "link": "https://www.imdb.com/title/tt0281491/",
@@ -3861,8 +3826,8 @@
     "certificate": "TV-14",
     "keywords": "male protagonist, brother brother relationship, laugh track, name dropping, pub",
     "countriesOfOrigin": "GB",
-    "meterRanking": "2486",
-    "meterRankChange": "DOWN 808",
+    "meterRanking": "1817",
+    "meterRankChange": "UP 669",
     "directors": "",
     "writers": "",
     "stars": "Ford Kiernan, Greg Hemphill, Paul Riley",
@@ -3882,7 +3847,42 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
+  },
+  {
+    "Rank": 111,
+    "name": "X-Men &apos;97",
+    "IMDb Rating": 8.7,
+    "link": "https://www.imdb.com/title/tt16026746/",
+    "image": "https://m.media-amazon.com/images/M/MV5BZDE0Zjk5OGYtZTk3OC00ZDZhLWE2NGQtNzc3NmJhNjljYzY5XkEyXkFqcGc@._V1_.jpg",
+    "plot": "A band of mutants use their uncanny gifts to protect a world that hates and fears them; they&apos;re challenged like never before, forced to face a dangerous and unexpected new future.",
+    "genres": "Animation, Action, Adventure",
+    "runtime": 0,
+    "certificate": "TV-14",
+    "keywords": "mutant, based on comic book, based on comic, x men, superhero",
+    "countriesOfOrigin": "US",
+    "meterRanking": "584",
+    "meterRankChange": "DOWN 102",
+    "directors": "",
+    "writers": "",
+    "stars": "Terri Douglas, Ray Chase, George Buza",
+    "topCast": "Terri Douglas, Ray Chase, George Buza, Ross Marquand",
+    "budget": "",
+    "openingWeekendGross": "",
+    "lifetimeGross": "",
+    "worldwideGross": "",
+    "filmingLocations": "Marvel Studios Animation - Burbank, California, USA",
+    "spokenLanguages": "English",
+    "soundMix": "Dolby Digital, Dolby Atmos",
+    "aspectRatio": "2.20 : 1",
+    "color": "",
+    "awardWins": 6,
+    "awardNominations": 16,
+    "titleType": "TV Series",
+    "isSeries": true,
+    "isEpisode": false,
+    "isAdult": false,
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 112,
@@ -3896,8 +3896,8 @@
     "certificate": "TV-MA",
     "keywords": "samurai, adult animation, sword, revenge, female full frontal nudity",
     "countriesOfOrigin": "US",
-    "meterRanking": "588",
-    "meterRankChange": "UP 14",
+    "meterRanking": "524",
+    "meterRankChange": "UP 64",
     "directors": "",
     "writers": "",
     "stars": "Maya Erskine, George Takei, Masi Oka",
@@ -3917,7 +3917,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 113,
@@ -3931,8 +3931,8 @@
     "certificate": "TV-14",
     "keywords": "based on mahabharata, reference to the bhagavad gita, reference to krishna the hindu deity, dice game, throne",
     "countriesOfOrigin": "IN",
-    "meterRanking": "3728",
-    "meterRankChange": "DOWN 369",
+    "meterRanking": "4929",
+    "meterRankChange": "DOWN 1201",
     "directors": "",
     "writers": "",
     "stars": "Harish Bhimani, Nitish Bharadwaj, Mukesh Khanna",
@@ -3952,7 +3952,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 114,
@@ -3966,8 +3966,8 @@
     "certificate": "TV-14",
     "keywords": "satire, beer, cult tv, family as protagonists, dysfunctional family",
     "countriesOfOrigin": "US",
-    "meterRanking": "151",
-    "meterRankChange": "UP 3",
+    "meterRanking": "149",
+    "meterRankChange": "UP 2",
     "directors": "",
     "writers": "",
     "stars": "Dan Castellaneta, Nancy Cartwright, Julie Kavner",
@@ -3987,7 +3987,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 115,
@@ -4001,8 +4001,8 @@
     "certificate": "TV-Y7-FV",
     "keywords": "dc animated universe, superhero, superhero team, based on comic book, justice league",
     "countriesOfOrigin": "US",
-    "meterRanking": "1827",
-    "meterRankChange": "UP 213",
+    "meterRanking": "2041",
+    "meterRankChange": "DOWN 214",
     "directors": "",
     "writers": "",
     "stars": "George Newbern, Kevin Conroy, Phil LaMarr",
@@ -4022,7 +4022,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 116,
@@ -4036,8 +4036,8 @@
     "certificate": "TV-14",
     "keywords": "misanthropy, medical drama, hospital, medical doctor, prescription drug abuse",
     "countriesOfOrigin": "US",
-    "meterRanking": "114",
-    "meterRankChange": "UP 17",
+    "meterRanking": "117",
+    "meterRankChange": "DOWN 3",
     "directors": "",
     "writers": "",
     "stars": "Hugh Laurie, Omar Epps, Robert Sean Leonard",
@@ -4057,7 +4057,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 117,
@@ -4071,8 +4071,8 @@
     "certificate": "TV-14",
     "keywords": "female nudity, politics, xenophobia, prejudice, supernatural power",
     "countriesOfOrigin": "JP",
-    "meterRanking": "537",
-    "meterRankChange": "UP 27",
+    "meterRanking": "539",
+    "meterRankChange": "DOWN 2",
     "directors": "",
     "writers": "",
     "stars": "Jun Fukuyama, Takahiro Sakurai, Johnny Yong Bosch",
@@ -4092,7 +4092,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 118,
@@ -4106,8 +4106,8 @@
     "certificate": "TV-PG",
     "keywords": "anime animation, combat sport, shonen anime animation, boxing sport, shounen",
     "countriesOfOrigin": "JP",
-    "meterRanking": "1347",
-    "meterRankChange": "UP 52",
+    "meterRanking": "1447",
+    "meterRankChange": "DOWN 100",
     "directors": "",
     "writers": "",
     "stars": "Rikiya Koyama, K\u00f4hei Kiyasu, Steve Staley",
@@ -4127,45 +4127,10 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 119,
-    "name": "Ramayan",
-    "IMDb Rating": 9,
-    "link": "https://www.imdb.com/title/tt0268093/",
-    "image": "https://m.media-amazon.com/images/M/MV5BN2ZhOGFhNDgtZDdiNy00OTM1LTkwYzctN2ZlYTY5MDJlMTFmXkEyXkFqcGc@._V1_.jpg",
-    "plot": "An adaptation of the ancient epic in which the exiled Prince Rama and his brother Laxman set out to save Rama&apos;s wife, Sita, who has been kidnapped by the demon king of Lanka Ravana.",
-    "genres": "Adventure, Drama, Family",
-    "runtime": 0,
-    "certificate": "TV-14",
-    "keywords": "indian mythology, kidnapping, battle, incarnation, exile",
-    "countriesOfOrigin": "IN",
-    "meterRanking": "2522",
-    "meterRankChange": "DOWN 710",
-    "directors": "",
-    "writers": "",
-    "stars": "Arun Govil, Deepika Chikhalia, Sunil Lahri",
-    "topCast": "Arun Govil, Deepika Chikhalia, Sunil Lahri, Arvind Trivedi",
-    "budget": "IDR 100,000",
-    "openingWeekendGross": "",
-    "lifetimeGross": "",
-    "worldwideGross": "",
-    "filmingLocations": "",
-    "spokenLanguages": "Hindi",
-    "soundMix": "",
-    "aspectRatio": "4:3",
-    "color": "Color",
-    "awardWins": 1,
-    "awardNominations": 1,
-    "titleType": "TV Series",
-    "isSeries": true,
-    "isEpisode": false,
-    "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
-  },
-  {
-    "Rank": 120,
     "name": "The Adventures of Sherlock Holmes",
     "IMDb Rating": 8.7,
     "link": "https://www.imdb.com/title/tt0086661/",
@@ -4176,8 +4141,8 @@
     "certificate": "TV-PG",
     "keywords": "detective, based on short story, private detective, asexual interest, friendship",
     "countriesOfOrigin": "GB",
-    "meterRanking": "1665",
-    "meterRankChange": "DOWN 41",
+    "meterRanking": "1452",
+    "meterRankChange": "UP 213",
     "directors": "",
     "writers": "",
     "stars": "Jeremy Brett, David Burke, Rosalie Williams",
@@ -4197,7 +4162,42 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
+  },
+  {
+    "Rank": 120,
+    "name": "Ramayan",
+    "IMDb Rating": 9,
+    "link": "https://www.imdb.com/title/tt0268093/",
+    "image": "https://m.media-amazon.com/images/M/MV5BN2ZhOGFhNDgtZDdiNy00OTM1LTkwYzctN2ZlYTY5MDJlMTFmXkEyXkFqcGc@._V1_.jpg",
+    "plot": "An adaptation of the ancient epic in which the exiled Prince Rama and his brother Laxman set out to save Rama&apos;s wife, Sita, who has been kidnapped by the demon king of Lanka Ravana.",
+    "genres": "Adventure, Drama, Family",
+    "runtime": 0,
+    "certificate": "TV-14",
+    "keywords": "indian mythology, kidnapping, battle, incarnation, exile",
+    "countriesOfOrigin": "IN",
+    "meterRanking": "3946",
+    "meterRankChange": "DOWN 1424",
+    "directors": "",
+    "writers": "",
+    "stars": "Arun Govil, Deepika Chikhalia, Sunil Lahri",
+    "topCast": "Arun Govil, Deepika Chikhalia, Sunil Lahri, Arvind Trivedi",
+    "budget": "IDR 100,000",
+    "openingWeekendGross": "",
+    "lifetimeGross": "",
+    "worldwideGross": "",
+    "filmingLocations": "",
+    "spokenLanguages": "Hindi",
+    "soundMix": "",
+    "aspectRatio": "4:3",
+    "color": "Color",
+    "awardWins": 1,
+    "awardNominations": 1,
+    "titleType": "TV Series",
+    "isSeries": true,
+    "isEpisode": false,
+    "isAdult": false,
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 121,
@@ -4211,8 +4211,8 @@
     "certificate": "TV-14",
     "keywords": "conspiracy, police, internal affairs, police corruption, female police detective",
     "countriesOfOrigin": "GB",
-    "meterRanking": "304",
-    "meterRankChange": "DOWN 15",
+    "meterRanking": "288",
+    "meterRankChange": "UP 16",
     "directors": "",
     "writers": "",
     "stars": "Martin Compston, Vicky McClure, Adrian Dunbar",
@@ -4232,7 +4232,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 122,
@@ -4246,8 +4246,8 @@
     "certificate": "TV-PG",
     "keywords": "road trip, car, british, series, review",
     "countriesOfOrigin": "GB",
-    "meterRanking": "1264",
-    "meterRankChange": "UP 560",
+    "meterRanking": "1291",
+    "meterRankChange": "DOWN 27",
     "directors": "",
     "writers": "",
     "stars": "Jeremy Clarkson, Richard Hammond, James May",
@@ -4267,7 +4267,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 123,
@@ -4281,8 +4281,8 @@
     "certificate": "TV-Y",
     "keywords": "educational, educational television, male protagonist, kids family, santa claus",
     "countriesOfOrigin": "US",
-    "meterRanking": "4038",
-    "meterRankChange": "DOWN 835",
+    "meterRanking": "3235",
+    "meterRankChange": "UP 803",
     "directors": "",
     "writers": "",
     "stars": "Fred Rogers, Betty Aberlin, David Newell",
@@ -4302,7 +4302,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 124,
@@ -4316,8 +4316,8 @@
     "certificate": "TV-14",
     "keywords": "coach, football, small town, texas, high school",
     "countriesOfOrigin": "US",
-    "meterRanking": "383",
-    "meterRankChange": "UP 20",
+    "meterRanking": "429",
+    "meterRankChange": "DOWN 46",
     "directors": "",
     "writers": "",
     "stars": "Kyle Chandler, Connie Britton, Zach Gilford",
@@ -4337,7 +4337,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 125,
@@ -4351,8 +4351,8 @@
     "certificate": "TV-14",
     "keywords": "dysfunctional family, blue man, male protagonist, orange county california, family relationships",
     "countriesOfOrigin": "US",
-    "meterRanking": "370",
-    "meterRankChange": "UP 17",
+    "meterRanking": "403",
+    "meterRankChange": "DOWN 33",
     "directors": "",
     "writers": "",
     "stars": "Jason Bateman, Michael Cera, Portia de Rossi",
@@ -4372,7 +4372,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 126,
@@ -4386,8 +4386,8 @@
     "certificate": "TV-PG",
     "keywords": "boy, dog, human, cult tv, shapeshifter",
     "countriesOfOrigin": "US",
-    "meterRanking": "592",
-    "meterRankChange": "DOWN 17",
+    "meterRanking": "621",
+    "meterRankChange": "DOWN 29",
     "directors": "",
     "writers": "",
     "stars": "John DiMaggio, Jeremy Shada, Tom Kenny",
@@ -4407,7 +4407,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 127,
@@ -4421,8 +4421,8 @@
     "certificate": "TV-MA",
     "keywords": "gangster romanticization, hitman, organized crime, 21st century, 2020s",
     "countriesOfOrigin": "AU",
-    "meterRanking": "373",
-    "meterRankChange": "DOWN 65",
+    "meterRanking": "390",
+    "meterRankChange": "DOWN 17",
     "directors": "",
     "writers": "",
     "stars": "Scott Ryan, Justin Rosniak, Chika Yasumura",
@@ -4442,7 +4442,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 128,
@@ -4456,8 +4456,8 @@
     "certificate": "TV-14",
     "keywords": "family relationships, flashback, triplets, pregnancy, adoption",
     "countriesOfOrigin": "US",
-    "meterRanking": "276",
-    "meterRankChange": "UP 39",
+    "meterRanking": "291",
+    "meterRankChange": "DOWN 15",
     "directors": "",
     "writers": "",
     "stars": "Milo Ventimiglia, Mandy Moore, Sterling K. Brown",
@@ -4477,7 +4477,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 129,
@@ -4491,8 +4491,8 @@
     "certificate": "TV-MA",
     "keywords": "stand up comedian, new york city, jewish family, female protagonist, 1950s",
     "countriesOfOrigin": "US",
-    "meterRanking": "551",
-    "meterRankChange": "UP 8",
+    "meterRanking": "542",
+    "meterRankChange": "UP 9",
     "directors": "",
     "writers": "",
     "stars": "Rachel Brosnahan, Alex Borstein, Michael Zegen",
@@ -4512,7 +4512,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 130,
@@ -4526,8 +4526,8 @@
     "certificate": "TV-MA",
     "keywords": "dystopian sci fi, psychological drama, memory, office, mind control",
     "countriesOfOrigin": "US",
-    "meterRanking": "81",
-    "meterRankChange": "DOWN 1",
+    "meterRanking": "85",
+    "meterRankChange": "DOWN 4",
     "directors": "",
     "writers": "",
     "stars": "Adam Scott, Britt Lower, Zach Cherry",
@@ -4542,12 +4542,12 @@
     "aspectRatio": "2.39 : 1",
     "color": "Color",
     "awardWins": 51,
-    "awardNominations": 202,
+    "awardNominations": 203,
     "titleType": "TV Series",
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 131,
@@ -4561,8 +4561,8 @@
     "certificate": "TV-MA",
     "keywords": "existencialism, bare chested male, male nudity, life, advice",
     "countriesOfOrigin": "US",
-    "meterRanking": "1013",
-    "meterRankChange": "UP 164",
+    "meterRanking": "1104",
+    "meterRankChange": "DOWN 91",
     "directors": "",
     "writers": "",
     "stars": "John Wilson, Kyle MacLachlan, Niko Nelson",
@@ -4582,7 +4582,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 132,
@@ -4596,8 +4596,8 @@
     "certificate": "TV-14",
     "keywords": "upsc, ias aspirant, academia drama, friendship, competitive exam",
     "countriesOfOrigin": "IN",
-    "meterRanking": "1739",
-    "meterRankChange": "UP 495",
+    "meterRanking": "1424",
+    "meterRankChange": "UP 315",
     "directors": "",
     "writers": "",
     "stars": "Naveen Kasturia, Shivankit Singh Parihar, Sunny Hinduja",
@@ -4617,7 +4617,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 133,
@@ -4631,8 +4631,8 @@
     "certificate": "TV-14",
     "keywords": "laugh track, character name as series title, rabbit, car, raffle",
     "countriesOfOrigin": "GB",
-    "meterRanking": "2024",
-    "meterRankChange": "UP 346",
+    "meterRanking": "1788",
+    "meterRankChange": "UP 236",
     "directors": "",
     "writers": "",
     "stars": "Dermot Morgan, Ardal O'Hanlon, Frank Kelly",
@@ -4652,7 +4652,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 134,
@@ -4666,8 +4666,8 @@
     "certificate": "TV-MA",
     "keywords": "government, british government, politics, british comedy, mockumentary",
     "countriesOfOrigin": "GB",
-    "meterRanking": "1566",
-    "meterRankChange": "UP 9",
+    "meterRanking": "1211",
+    "meterRankChange": "UP 355",
     "directors": "",
     "writers": "",
     "stars": "Chris Addison, James Smith, Peter Capaldi",
@@ -4687,7 +4687,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 135,
@@ -4701,8 +4701,8 @@
     "certificate": "TV-14",
     "keywords": "police procedural crime, cop drama, police, murder, ankara turkey",
     "countriesOfOrigin": "TR",
-    "meterRanking": "2592",
-    "meterRankChange": "UP 249",
+    "meterRanking": "3242",
+    "meterRankChange": "DOWN 650",
     "directors": "",
     "writers": "",
     "stars": "Erdal Besik\u00e7ioglu, Inan\u00e7 Konuk\u00e7u, Ege Aydan",
@@ -4722,7 +4722,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 136,
@@ -4736,8 +4736,8 @@
     "certificate": "TV-MA",
     "keywords": "double life, police department, dark secret, homicide, serial murder",
     "countriesOfOrigin": "US",
-    "meterRanking": "38",
-    "meterRankChange": "DOWN 4",
+    "meterRanking": "32",
+    "meterRankChange": "UP 6",
     "directors": "",
     "writers": "",
     "stars": "Michael C. Hall, Jennifer Carpenter, David Zayas",
@@ -4757,7 +4757,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 137,
@@ -4771,8 +4771,8 @@
     "certificate": "TV-14",
     "keywords": "fbi agent, alien conspiracy, paranormal phenomenon, paranormal investigation, conspiracy",
     "countriesOfOrigin": "US",
-    "meterRanking": "118",
-    "meterRankChange": "UP 6",
+    "meterRanking": "126",
+    "meterRankChange": "DOWN 8",
     "directors": "",
     "writers": "",
     "stars": "David Duchovny, Gillian Anderson, Mitch Pileggi",
@@ -4786,13 +4786,13 @@
     "soundMix": "Dolby SR, Dolby",
     "aspectRatio": "16:9 HD, 4:3",
     "color": "Color",
-    "awardWins": 105,
+    "awardWins": 106,
     "awardNominations": 218,
     "titleType": "TV Series",
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 138,
@@ -4806,8 +4806,8 @@
     "certificate": "TV-14",
     "keywords": "political satire, indiana, feminism, absurd comedy, social commentary",
     "countriesOfOrigin": "US",
-    "meterRanking": "179",
-    "meterRankChange": "UP 31",
+    "meterRanking": "209",
+    "meterRankChange": "DOWN 30",
     "directors": "",
     "writers": "",
     "stars": "Amy Poehler, Jim O'Heir, Nick Offerman",
@@ -4827,7 +4827,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 139,
@@ -4841,8 +4841,8 @@
     "certificate": "TV-14",
     "keywords": "hercule poirot character, 1930s, murder, london england, secretary",
     "countriesOfOrigin": "GB",
-    "meterRanking": "361",
-    "meterRankChange": "DOWN 18",
+    "meterRanking": "388",
+    "meterRankChange": "DOWN 27",
     "directors": "",
     "writers": "",
     "stars": "David Suchet, Hugh Fraser, Philip Jackson",
@@ -4862,10 +4862,45 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 140,
+    "name": "Sapne vs Everyone",
+    "IMDb Rating": 9.2,
+    "link": "https://www.imdb.com/title/tt30263074/",
+    "image": "https://m.media-amazon.com/images/M/MV5BOTAyNzJkMDYtNGI4ZS00OGI4LTlkNTItZTQ5ZDVmYzAwN2JlXkEyXkFqcGc@._V1_.jpg",
+    "plot": "Two obsessive dreamers collide with the resistance of expectations, morality and each other.",
+    "genres": "Drama",
+    "runtime": 0,
+    "certificate": "",
+    "keywords": "psychological drama, political drama",
+    "countriesOfOrigin": "IN",
+    "meterRanking": "1124",
+    "meterRankChange": "UP 75",
+    "directors": "",
+    "writers": "",
+    "stars": "Ambrish Verma, Paramvir Cheema, Vijayant Kohli",
+    "topCast": "Ambrish Verma, Paramvir Cheema, Vijayant Kohli, Naveen Kasturia",
+    "budget": "",
+    "openingWeekendGross": "",
+    "lifetimeGross": "",
+    "worldwideGross": "",
+    "filmingLocations": "",
+    "spokenLanguages": "Hindi",
+    "soundMix": "Dolby Digital",
+    "aspectRatio": "",
+    "color": "Color",
+    "awardWins": 1,
+    "awardNominations": 2,
+    "titleType": "TV Series",
+    "isSeries": true,
+    "isEpisode": false,
+    "isAdult": false,
+    "last_updated": "2026-12-13T07:09:25.912281"
+  },
+  {
+    "Rank": 141,
     "name": "1883",
     "IMDb Rating": 8.6,
     "link": "https://www.imdb.com/title/tt13991232/",
@@ -4876,8 +4911,8 @@
     "certificate": "TV-MA",
     "keywords": "cowboy, west, journey, period drama, epic western",
     "countriesOfOrigin": "US",
-    "meterRanking": "292",
-    "meterRankChange": "UP 2",
+    "meterRanking": "324",
+    "meterRankChange": "DOWN 32",
     "directors": "",
     "writers": "",
     "stars": "Tim McGraw, Sam Elliott, Faith Hill",
@@ -4897,42 +4932,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
-  },
-  {
-    "Rank": 141,
-    "name": "Sapne vs Everyone",
-    "IMDb Rating": 9.2,
-    "link": "https://www.imdb.com/title/tt30263074/",
-    "image": "https://m.media-amazon.com/images/M/MV5BOTAyNzJkMDYtNGI4ZS00OGI4LTlkNTItZTQ5ZDVmYzAwN2JlXkEyXkFqcGc@._V1_.jpg",
-    "plot": "Two obsessive dreamers collide with the resistance of expectations, morality and each other.",
-    "genres": "Drama",
-    "runtime": 0,
-    "certificate": "",
-    "keywords": "psychological drama, political drama",
-    "countriesOfOrigin": "IN",
-    "meterRanking": "1199",
-    "meterRankChange": "UP 260",
-    "directors": "",
-    "writers": "",
-    "stars": "Ambrish Verma, Paramvir Cheema, Vijayant Kohli",
-    "topCast": "Ambrish Verma, Paramvir Cheema, Vijayant Kohli, Naveen Kasturia",
-    "budget": "",
-    "openingWeekendGross": "",
-    "lifetimeGross": "",
-    "worldwideGross": "",
-    "filmingLocations": "",
-    "spokenLanguages": "Hindi",
-    "soundMix": "Dolby Digital",
-    "aspectRatio": "",
-    "color": "Color",
-    "awardWins": 1,
-    "awardNominations": 0,
-    "titleType": "TV Series",
-    "isSeries": true,
-    "isEpisode": false,
-    "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 142,
@@ -4944,10 +4944,10 @@
     "genres": "Action, Crime, Drama",
     "runtime": 0,
     "certificate": "TV-MA",
-    "keywords": "vigilante, superhero, blind man, lawyer, crime boss",
+    "keywords": "vigilante, blind man, superhero, lawyer, crime boss",
     "countriesOfOrigin": "US",
-    "meterRanking": "265",
-    "meterRankChange": "UP 34",
+    "meterRanking": "266",
+    "meterRankChange": "DOWN 1",
     "directors": "",
     "writers": "",
     "stars": "Charlie Cox, Vincent D'Onofrio, Deborah Ann Woll",
@@ -4967,7 +4967,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 143,
@@ -4981,8 +4981,8 @@
     "certificate": "TV-MA",
     "keywords": "queen, royal family, british monarchy, female protagonist, queen of england",
     "countriesOfOrigin": "GB",
-    "meterRanking": "200",
-    "meterRankChange": "UP 28",
+    "meterRanking": "139",
+    "meterRankChange": "UP 61",
     "directors": "",
     "writers": "",
     "stars": "Claire Foy, Olivia Colman, Imelda Staunton",
@@ -5002,7 +5002,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 144,
@@ -5016,8 +5016,8 @@
     "certificate": "TV-PG",
     "keywords": "catchphrase, showoff, strange behavior, mockery, gujarati family",
     "countriesOfOrigin": "IN",
-    "meterRanking": "",
-    "meterRankChange": "",
+    "meterRanking": "4301",
+    "meterRankChange": "UP 5917",
     "directors": "",
     "writers": "",
     "stars": "Satish Shah, Ratna Pathak Shah, Sumeet Raghavan",
@@ -5037,7 +5037,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 145,
@@ -5051,8 +5051,8 @@
     "certificate": "TV-MA",
     "keywords": "1870s, south dakota, saloon, profanity, violence",
     "countriesOfOrigin": "US",
-    "meterRanking": "415",
-    "meterRankChange": "DOWN 4",
+    "meterRanking": "362",
+    "meterRankChange": "UP 53",
     "directors": "",
     "writers": "",
     "stars": "Timothy Olyphant, Ian McShane, Molly Parker",
@@ -5072,7 +5072,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 146,
@@ -5086,8 +5086,8 @@
     "certificate": "TV-MA",
     "keywords": "african american, atlanta georgia, rapper, cousin cousin relationship, character credited as self",
     "countriesOfOrigin": "US",
-    "meterRanking": "618",
-    "meterRankChange": "UP 44",
+    "meterRanking": "686",
+    "meterRankChange": "DOWN 68",
     "directors": "",
     "writers": "",
     "stars": "Donald Glover, Brian Tyree Henry, LaKeith Stanfield",
@@ -5107,7 +5107,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 147,
@@ -5121,8 +5121,8 @@
     "certificate": "Not Rated",
     "keywords": "physical comedy, slapstick comedy, stupidity, tiger aspect, comedy of errors",
     "countriesOfOrigin": "GB",
-    "meterRanking": "1352",
-    "meterRankChange": "DOWN 201",
+    "meterRanking": "1304",
+    "meterRankChange": "UP 48",
     "directors": "",
     "writers": "",
     "stars": "Rowan Atkinson, Matilda Ziegler, Robin Driscoll",
@@ -5142,7 +5142,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 148,
@@ -5156,8 +5156,8 @@
     "certificate": "TV-MA",
     "keywords": "prison, interview, police, police investigation, murder",
     "countriesOfOrigin": "US",
-    "meterRanking": "219",
-    "meterRankChange": "UP 63",
+    "meterRanking": "265",
+    "meterRankChange": "DOWN 46",
     "directors": "",
     "writers": "",
     "stars": "Jonathan Groff, Holt McCallany, Anna Torv",
@@ -5177,7 +5177,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 149,
@@ -5191,8 +5191,8 @@
     "certificate": "TV-14",
     "keywords": "pulitzer prize source, based on novel, evil man, hero, criminal",
     "countriesOfOrigin": "US",
-    "meterRanking": "377",
-    "meterRankChange": "UP 113",
+    "meterRanking": "448",
+    "meterRankChange": "DOWN 71",
     "directors": "",
     "writers": "",
     "stars": "Robert Duvall, Tommy Lee Jones, Danny Glover",
@@ -5212,7 +5212,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 150,
@@ -5226,8 +5226,8 @@
     "certificate": "TV-MA",
     "keywords": "nordic noir, bilingual, sweden, female police detective, female protagonist",
     "countriesOfOrigin": "SE",
-    "meterRanking": "791",
-    "meterRankChange": "UP 50",
+    "meterRanking": "774",
+    "meterRankChange": "UP 17",
     "directors": "",
     "writers": "",
     "stars": "Sofia Helin, Rafael Pettersson, Sarah Boberg",
@@ -5247,7 +5247,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 151,
@@ -5261,8 +5261,8 @@
     "certificate": "TV-MA",
     "keywords": "1980s, homosexuality, aids, gay man, gay",
     "countriesOfOrigin": "GB",
-    "meterRanking": "1497",
-    "meterRankChange": "UP 163",
+    "meterRanking": "1582",
+    "meterRankChange": "DOWN 85",
     "directors": "",
     "writers": "",
     "stars": "Olly Alexander, Nathaniel Curtis, Shaun Dooley",
@@ -5282,7 +5282,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 152,
@@ -5296,8 +5296,8 @@
     "certificate": "TV-MA",
     "keywords": "machiavellianism, female rear nudity, female nudity, government corruption, media manipulation",
     "countriesOfOrigin": "US",
-    "meterRanking": "442",
-    "meterRankChange": "DOWN 19",
+    "meterRanking": "401",
+    "meterRankChange": "UP 41",
     "directors": "",
     "writers": "",
     "stars": "Kevin Spacey, Michel Gill, Robin Wright",
@@ -5317,7 +5317,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 153,
@@ -5331,8 +5331,8 @@
     "certificate": "TV-14",
     "keywords": "anime, school, shounen, based on manga, volleyball sport",
     "countriesOfOrigin": "JP",
-    "meterRanking": "1029",
-    "meterRankChange": "UP 43",
+    "meterRanking": "1030",
+    "meterRankChange": "DOWN 1",
     "directors": "",
     "writers": "",
     "stars": "Ayumu Murase, Kaito Ishikawa, Yu Hayashi",
@@ -5352,7 +5352,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 154,
@@ -5366,8 +5366,8 @@
     "certificate": "TV-PG",
     "keywords": "aristocracy, early modern period, crossdressing, female nudity, sitcom comedy",
     "countriesOfOrigin": "GB",
-    "meterRanking": "1860",
-    "meterRankChange": "UP 695",
+    "meterRanking": "2490",
+    "meterRankChange": "DOWN 630",
     "directors": "",
     "writers": "",
     "stars": "Rowan Atkinson, Tony Robinson, Tim McInnerny",
@@ -5387,7 +5387,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 155,
@@ -5401,8 +5401,8 @@
     "certificate": "TV-MA",
     "keywords": "gore, 2d animation, caveman, dinosaur, barbarian",
     "countriesOfOrigin": "US",
-    "meterRanking": "1377",
-    "meterRankChange": "DOWN 134",
+    "meterRanking": "1395",
+    "meterRankChange": "DOWN 18",
     "directors": "",
     "writers": "",
     "stars": "Aaron LaPlante, La\u00ebtitia E\u00efdo, Fred Tatasciore",
@@ -5422,7 +5422,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 156,
@@ -5436,8 +5436,8 @@
     "certificate": "TV-MA",
     "keywords": "spy, dgse, cia agent, french intelligence, paris france",
     "countriesOfOrigin": "FR",
-    "meterRanking": "866",
-    "meterRankChange": "DOWN 55",
+    "meterRanking": "706",
+    "meterRankChange": "UP 160",
     "directors": "",
     "writers": "",
     "stars": "Mathieu Kassovitz, Florence Loiret Caille, Jonathan Zacca\u00ef",
@@ -5457,7 +5457,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 157,
@@ -5471,8 +5471,8 @@
     "certificate": "TV-PG",
     "keywords": "adult as child, girl wears eyeglasses, man wears eyeglasses, hispanic comedy, laugh track",
     "countriesOfOrigin": "MX",
-    "meterRanking": "3120",
-    "meterRankChange": "DOWN 21",
+    "meterRanking": "4598",
+    "meterRankChange": "DOWN 1478",
     "directors": "",
     "writers": "",
     "stars": "Roberto G\u00f3mez Bola\u00f1os, Ram\u00f3n Vald\u00e9s, Florinda Meza",
@@ -5492,7 +5492,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 158,
@@ -5506,8 +5506,8 @@
     "certificate": "TV-14",
     "keywords": "rebellion, star wars, dystopian sci fi, empire, army",
     "countriesOfOrigin": "US",
-    "meterRanking": "169",
-    "meterRankChange": "UP 10",
+    "meterRanking": "153",
+    "meterRankChange": "UP 16",
     "directors": "",
     "writers": "",
     "stars": "Diego Luna, Denise Gough, Stellan Skarsg\u00e5rd",
@@ -5522,12 +5522,12 @@
     "aspectRatio": "2.39 : 1",
     "color": "Color",
     "awardWins": 44,
-    "awardNominations": 137,
+    "awardNominations": 138,
     "titleType": "TV Series",
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 159,
@@ -5541,8 +5541,8 @@
     "certificate": "TV-14",
     "keywords": "bounty hunter, star wars, armor, mandalorian, outer space",
     "countriesOfOrigin": "US",
-    "meterRanking": "328",
-    "meterRankChange": "UP 26",
+    "meterRanking": "342",
+    "meterRankChange": "DOWN 14",
     "directors": "",
     "writers": "",
     "stars": "Pedro Pascal, Chris Bartlett, Katee Sackhoff",
@@ -5562,7 +5562,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 160,
@@ -5576,8 +5576,8 @@
     "certificate": "TV-14",
     "keywords": "love, kdrama, korean drama, feel good romance, 2010s",
     "countriesOfOrigin": "KR",
-    "meterRanking": "909",
-    "meterRankChange": "UP 18",
+    "meterRanking": "953",
+    "meterRankChange": "DOWN 44",
     "directors": "",
     "writers": "",
     "stars": "Hyun Bin, Son Ye-jin, Seo Ji-hye",
@@ -5597,7 +5597,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 161,
@@ -5611,8 +5611,8 @@
     "certificate": "TV-MA",
     "keywords": "godfather, tv mini series, landmark, showbiz drama, albert s. ruddy character",
     "countriesOfOrigin": "US",
-    "meterRanking": "305",
-    "meterRankChange": "DOWN 41",
+    "meterRanking": "396",
+    "meterRankChange": "DOWN 91",
     "directors": "",
     "writers": "",
     "stars": "Miles Teller, Matthew Goode, Dan Fogler",
@@ -5632,7 +5632,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 162,
@@ -5646,8 +5646,8 @@
     "certificate": "TV-PG",
     "keywords": "minister, british government, british politics, civil servant, bureaucrat",
     "countriesOfOrigin": "GB",
-    "meterRanking": "2542",
-    "meterRankChange": "UP 2001",
+    "meterRanking": "3042",
+    "meterRankChange": "DOWN 500",
     "directors": "",
     "writers": "",
     "stars": "Paul Eddington, Nigel Hawthorne, Derek Fowlds",
@@ -5667,7 +5667,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 163,
@@ -5681,8 +5681,8 @@
     "certificate": "TV-MA",
     "keywords": "japan, based on novel, 17th century, samurai action, female topless nudity",
     "countriesOfOrigin": "US",
-    "meterRanking": "246",
-    "meterRankChange": "UP 12",
+    "meterRanking": "268",
+    "meterRankChange": "DOWN 22",
     "directors": "",
     "writers": "",
     "stars": "Cosmo Jarvis, Hiroyuki Sanada, Anna Sawai",
@@ -5702,7 +5702,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 164,
@@ -5716,8 +5716,8 @@
     "certificate": "TV-MA",
     "keywords": "prequel, based on novella, westeros, game of thrones, knight",
     "countriesOfOrigin": "US",
-    "meterRanking": "88",
-    "meterRankChange": "DOWN 6",
+    "meterRanking": "84",
+    "meterRankChange": "UP 4",
     "directors": "",
     "writers": "",
     "stars": "Peter Claffey, Dexter Sol Ansell, Daniel Ings",
@@ -5732,12 +5732,12 @@
     "aspectRatio": "2.00 : 1",
     "color": "Color",
     "awardWins": 1,
-    "awardNominations": 30,
+    "awardNominations": 35,
     "titleType": "TV Series",
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 165,
@@ -5751,8 +5751,8 @@
     "certificate": "",
     "keywords": "tv mini series, world war two, colorized black and white footage, war footage, failed military strategy",
     "countriesOfOrigin": "GB",
-    "meterRanking": "",
-    "meterRankChange": "",
+    "meterRanking": "4109",
+    "meterRankChange": "UP 2058",
     "directors": "",
     "writers": "",
     "stars": "Derek Jacobi, Adolf Hitler, Geoffrey Wawro",
@@ -5772,7 +5772,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 166,
@@ -5786,8 +5786,8 @@
     "certificate": "TV-MA",
     "keywords": "1980s, new york city, ball culture, voguing, gay",
     "countriesOfOrigin": "US",
-    "meterRanking": "1720",
-    "meterRankChange": "DOWN 20",
+    "meterRanking": "1650",
+    "meterRankChange": "UP 70",
     "directors": "",
     "writers": "",
     "stars": "Michaela Ja\u00e9 (MJ) Rodriguez, Dominique Jackson, Indya Moore",
@@ -5807,7 +5807,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 167,
@@ -5821,8 +5821,8 @@
     "certificate": "TV-MA",
     "keywords": "shifting power, treason, camorra, organised crime, cocaine war",
     "countriesOfOrigin": "IT",
-    "meterRanking": "803",
-    "meterRankChange": "UP 25",
+    "meterRanking": "834",
+    "meterRankChange": "DOWN 31",
     "directors": "",
     "writers": "",
     "stars": "Salvatore Esposito, Marco D'Amore, Cristiana Dell'Anna",
@@ -5842,7 +5842,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 168,
@@ -5856,8 +5856,8 @@
     "certificate": "TV-PG",
     "keywords": "sherlock holmes character, dr. john watson character, whodunnit mystery, 19th century, based on short story",
     "countriesOfOrigin": "GB",
-    "meterRanking": "2447",
-    "meterRankChange": "DOWN 35",
+    "meterRanking": "2428",
+    "meterRankChange": "UP 19",
     "directors": "",
     "writers": "",
     "stars": "Jeremy Brett, Edward Hardwicke, Rosalie Williams",
@@ -5877,7 +5877,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 169,
@@ -5891,8 +5891,8 @@
     "certificate": "TV-PG",
     "keywords": "based on manga, superhero action, anime, satire comedy, male protagonist",
     "countriesOfOrigin": "JP",
-    "meterRanking": "641",
-    "meterRankChange": "UP 58",
+    "meterRanking": "634",
+    "meterRankChange": "UP 7",
     "directors": "",
     "writers": "",
     "stars": "Makoto Furukawa, Kaito Ishikawa, Max Mittelman",
@@ -5912,7 +5912,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 170,
@@ -5926,8 +5926,8 @@
     "certificate": "TV-PG",
     "keywords": "regency era, prince regent, prince, prince of wales, regent",
     "countriesOfOrigin": "GB",
-    "meterRanking": "2414",
-    "meterRankChange": "UP 120",
+    "meterRanking": "3168",
+    "meterRankChange": "DOWN 754",
     "directors": "",
     "writers": "",
     "stars": "Rowan Atkinson, Tony Robinson, Hugh Laurie",
@@ -5947,7 +5947,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 171,
@@ -5961,8 +5961,8 @@
     "certificate": "TV-MA",
     "keywords": "newsroom, ethics, television producer, news reporting, tv news",
     "countriesOfOrigin": "US",
-    "meterRanking": "624",
-    "meterRankChange": "DOWN 79",
+    "meterRanking": "467",
+    "meterRankChange": "UP 157",
     "directors": "",
     "writers": "",
     "stars": "Jeff Daniels, Emily Mortimer, John Gallagher Jr.",
@@ -5982,7 +5982,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 172,
@@ -5996,8 +5996,8 @@
     "certificate": "TV-MA",
     "keywords": "villain, prequel, spin off, origin story, based on comic",
     "countriesOfOrigin": "US",
-    "meterRanking": "309",
-    "meterRankChange": "DOWN 24",
+    "meterRanking": "349",
+    "meterRankChange": "DOWN 40",
     "directors": "",
     "writers": "",
     "stars": "Colin Farrell, Cristin Milioti, Rhenzy Feliz",
@@ -6017,7 +6017,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 173,
@@ -6031,8 +6031,8 @@
     "certificate": "TV-14",
     "keywords": "crime documentary, murder, true crime, docuseries documentary, suspicion of murder",
     "countriesOfOrigin": "US",
-    "meterRanking": "1124",
-    "meterRankChange": "UP 372",
+    "meterRanking": "1303",
+    "meterRankChange": "DOWN 179",
     "directors": "",
     "writers": "",
     "stars": "Robert Durst, Andrew Jarecki, Charles Bagli",
@@ -6052,7 +6052,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 174,
@@ -6066,8 +6066,8 @@
     "certificate": "TV-14",
     "keywords": "social commentary, justice, police procedural crime, cop drama, police station",
     "countriesOfOrigin": "US",
-    "meterRanking": "1202",
-    "meterRankChange": "UP 261",
+    "meterRanking": "1289",
+    "meterRankChange": "DOWN 87",
     "directors": "",
     "writers": "",
     "stars": "Richard Belzer, Clark Johnson, Yaphet Kotto",
@@ -6087,7 +6087,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 175,
@@ -6101,8 +6101,8 @@
     "certificate": "TV-PG",
     "keywords": "found family, rural setting, orphan, prince edward island, coming of age",
     "countriesOfOrigin": "CA",
-    "meterRanking": "930",
-    "meterRankChange": "DOWN 61",
+    "meterRanking": "1060",
+    "meterRankChange": "DOWN 130",
     "directors": "",
     "writers": "",
     "stars": "Amybeth McNulty, Geraldine James, R.H. Thomson",
@@ -6122,7 +6122,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 176,
@@ -6136,8 +6136,8 @@
     "certificate": "TV-MA",
     "keywords": "female full frontal nudity, female topless nudity, murder, 1920s, nude dead woman",
     "countriesOfOrigin": "US",
-    "meterRanking": "316",
-    "meterRankChange": "DOWN 15",
+    "meterRanking": "338",
+    "meterRankChange": "DOWN 22",
     "directors": "",
     "writers": "",
     "stars": "Steve Buscemi, Kelly Macdonald, Michael Shannon",
@@ -6157,7 +6157,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 177,
@@ -6171,8 +6171,8 @@
     "certificate": "TV-14",
     "keywords": "role playing game, dungeons and dragons, fantasy game, dungeon master, board game",
     "countriesOfOrigin": "US",
-    "meterRanking": "3032",
-    "meterRankChange": "DOWN 877",
+    "meterRanking": "2531",
+    "meterRankChange": "UP 501",
     "directors": "",
     "writers": "",
     "stars": "Matthew Mercer, Liam O'Brien, Taliesin Jaffe",
@@ -6192,7 +6192,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 178,
@@ -6206,8 +6206,8 @@
     "certificate": "TV-MA",
     "keywords": "lesbian, coming out, opioid withdrawal, corporate crime, based on true story",
     "countriesOfOrigin": "US",
-    "meterRanking": "705",
-    "meterRankChange": "DOWN 59",
+    "meterRanking": "737",
+    "meterRankChange": "DOWN 32",
     "directors": "",
     "writers": "",
     "stars": "Michael Keaton, Peter Sarsgaard, Michael Stuhlbarg",
@@ -6227,7 +6227,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 179,
@@ -6241,8 +6241,8 @@
     "certificate": "TV-14",
     "keywords": "web series, mother son relationship, sibling rivalry, sister, comics",
     "countriesOfOrigin": "IN",
-    "meterRanking": "",
-    "meterRankChange": "",
+    "meterRanking": "2774",
+    "meterRankChange": "UP 5047",
     "directors": "",
     "writers": "",
     "stars": "Hetal Gada, Rajesh Kumar, Anngad Raaj",
@@ -6262,7 +6262,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 180,
@@ -6276,8 +6276,8 @@
     "certificate": "TV-MA",
     "keywords": "spy, adult animation, domineering mother, violence, espionage",
     "countriesOfOrigin": "US",
-    "meterRanking": "794",
-    "meterRankChange": "UP 68",
+    "meterRanking": "767",
+    "meterRankChange": "UP 27",
     "directors": "",
     "writers": "",
     "stars": "H. Jon Benjamin, Judy Greer, Amber Nash",
@@ -6297,7 +6297,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 181,
@@ -6311,8 +6311,8 @@
     "certificate": "TV-MA",
     "keywords": "adult animation, 2d animation, space, exploration, female protagonist",
     "countriesOfOrigin": "US",
-    "meterRanking": "916",
-    "meterRankChange": "UP 123",
+    "meterRanking": "1029",
+    "meterRankChange": "DOWN 113",
     "directors": "",
     "writers": "",
     "stars": "Sunita Mani, Wunmi Mosaku, Bob Stephenson",
@@ -6332,7 +6332,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 182,
@@ -6346,8 +6346,8 @@
     "certificate": "Approved",
     "keywords": "character name as series title, two word series title, eastern roman empire, kingdom of aksum, arabian peninsula",
     "countriesOfOrigin": "AE",
-    "meterRanking": "4211",
-    "meterRankChange": "DOWN 532",
+    "meterRanking": "2351",
+    "meterRankChange": "UP 1860",
     "directors": "",
     "writers": "",
     "stars": "Samer Ismail, Assad Khalifa, Mehyar Khaddour",
@@ -6367,7 +6367,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 183,
@@ -6381,8 +6381,8 @@
     "certificate": "TV-14",
     "keywords": "robot, robot sci fi, cringe comedy, near future, horror host",
     "countriesOfOrigin": "US",
-    "meterRanking": "2800",
-    "meterRankChange": "DOWN 148",
+    "meterRanking": "2434",
+    "meterRankChange": "UP 366",
     "directors": "",
     "writers": "",
     "stars": "Joel Hodgson, Michael J. Nelson, Trace Beaulieu",
@@ -6402,7 +6402,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 184,
@@ -6416,8 +6416,8 @@
     "certificate": "TV-G",
     "keywords": "1960s, 1970s, bugs bunny character, animal character name as title, smoky the genie character",
     "countriesOfOrigin": "US",
-    "meterRanking": "4257",
-    "meterRankChange": "UP 488",
+    "meterRanking": "3253",
+    "meterRankChange": "UP 1004",
     "directors": "",
     "writers": "",
     "stars": "Mel Blanc, June Foray, Daws Butler",
@@ -6431,13 +6431,13 @@
     "soundMix": "Stereo",
     "aspectRatio": "1.33 : 1",
     "color": "",
-    "awardWins": 1,
+    "awardWins": 2,
     "awardNominations": 0,
     "titleType": "TV Series",
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 185,
@@ -6451,8 +6451,8 @@
     "certificate": "TV-MA",
     "keywords": "reference to the gunfight at the o.k. corral, u.s. marshal service, u.s. deputy marshal, crime gang, u.s. marshal",
     "countriesOfOrigin": "US",
-    "meterRanking": "253",
-    "meterRankChange": "UP 40",
+    "meterRanking": "293",
+    "meterRankChange": "DOWN 40",
     "directors": "",
     "writers": "",
     "stars": "Timothy Olyphant, Nick Searcy, Joelle Carter",
@@ -6472,7 +6472,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 186,
@@ -6486,8 +6486,8 @@
     "certificate": "TV-MA",
     "keywords": "cringe comedy, quirky comedy, docuseries documentary, satire comedy, dark comedy",
     "countriesOfOrigin": "US",
-    "meterRanking": "94",
-    "meterRankChange": "UP 69",
+    "meterRanking": "108",
+    "meterRankChange": "DOWN 14",
     "directors": "",
     "writers": "",
     "stars": "Nathan Fielder, Journey Baker, Anna Lamadrid",
@@ -6507,7 +6507,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 187,
@@ -6521,8 +6521,8 @@
     "certificate": "TV-MA",
     "keywords": "government conspiracy, 1980s, friendship, monster, small town",
     "countriesOfOrigin": "US",
-    "meterRanking": "50",
-    "meterRankChange": "UP 6",
+    "meterRanking": "63",
+    "meterRankChange": "DOWN 13",
     "directors": "",
     "writers": "",
     "stars": "Millie Bobby Brown, Finn Wolfhard, Winona Ryder",
@@ -6537,12 +6537,12 @@
     "aspectRatio": "2.00 : 1",
     "color": "Color",
     "awardWins": 128,
-    "awardNominations": 357,
+    "awardNominations": 363,
     "titleType": "TV Series",
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 188,
@@ -6556,8 +6556,8 @@
     "certificate": "TV-PG",
     "keywords": "panel show, british humour, knowledge, british comedy, team",
     "countriesOfOrigin": "GB",
-    "meterRanking": "3799",
-    "meterRankChange": "UP 1280",
+    "meterRanking": "2704",
+    "meterRankChange": "UP 1095",
     "directors": "",
     "writers": "",
     "stars": "Alan Davies, Sandi Toksvig, Stephen Fry",
@@ -6577,45 +6577,10 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 189,
-    "name": "Battlestar Galactica",
-    "IMDb Rating": 8.5,
-    "link": "https://www.imdb.com/title/tt0314979/",
-    "image": "https://m.media-amazon.com/images/M/MV5BNjYwYTVjMWMtZDEwYS00ODUzLWIwN2UtYTRjODUxYzU4MWEzXkEyXkFqcGc@._V1_.jpg",
-    "plot": "Following the destruction of the Twelve Colonies of Kobol by the Cylons, a rag-tag fugitive fleet of the last remnants of mankind flees the pursuing Cylons while simultaneously searching for their true home: Earth.",
-    "genres": "Action, Adventure, Drama",
-    "runtime": 0,
-    "certificate": "TV-14",
-    "keywords": "woman smokes a cigar, time dilation, woman wears a uniform, space sci fi, artificial intelligence sci fi",
-    "countriesOfOrigin": "US",
-    "meterRanking": "1638",
-    "meterRankChange": "UP 115",
-    "directors": "",
-    "writers": "",
-    "stars": "Edward James Olmos, Mary McDonnell, Katee Sackhoff",
-    "topCast": "Edward James Olmos, Mary McDonnell, Katee Sackhoff, Jamie Bamber",
-    "budget": "USD 14,000,000",
-    "openingWeekendGross": "",
-    "lifetimeGross": "",
-    "worldwideGross": "",
-    "filmingLocations": "Horseshoe Bay, West Vancouver, British Columbia, Canada",
-    "spokenLanguages": "English",
-    "soundMix": "Dolby Digital",
-    "aspectRatio": "16:9 HD",
-    "color": "Color",
-    "awardWins": 5,
-    "awardNominations": 7,
-    "titleType": "TV Mini Series",
-    "isSeries": true,
-    "isEpisode": false,
-    "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
-  },
-  {
-    "Rank": 190,
     "name": "Endeavour",
     "IMDb Rating": 8.6,
     "link": "https://www.imdb.com/title/tt2701582/",
@@ -6626,8 +6591,8 @@
     "certificate": "TV-14",
     "keywords": "police, 1960s, oxford england, younger version of character, character name as series title",
     "countriesOfOrigin": "GB",
-    "meterRanking": "876",
-    "meterRankChange": "DOWN 13",
+    "meterRanking": "791",
+    "meterRankChange": "UP 85",
     "directors": "",
     "writers": "",
     "stars": "Shaun Evans, Roger Allam, James Bradshaw",
@@ -6647,7 +6612,42 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
+  },
+  {
+    "Rank": 190,
+    "name": "Battlestar Galactica",
+    "IMDb Rating": 8.5,
+    "link": "https://www.imdb.com/title/tt0314979/",
+    "image": "https://m.media-amazon.com/images/M/MV5BNjYwYTVjMWMtZDEwYS00ODUzLWIwN2UtYTRjODUxYzU4MWEzXkEyXkFqcGc@._V1_.jpg",
+    "plot": "Following the destruction of the Twelve Colonies of Kobol by the Cylons, a rag-tag fugitive fleet of the last remnants of mankind flees the pursuing Cylons while simultaneously searching for their true home: Earth.",
+    "genres": "Action, Adventure, Drama",
+    "runtime": 0,
+    "certificate": "TV-14",
+    "keywords": "woman smokes a cigar, time dilation, woman wears a uniform, space sci fi, artificial intelligence sci fi",
+    "countriesOfOrigin": "US",
+    "meterRanking": "2078",
+    "meterRankChange": "DOWN 440",
+    "directors": "",
+    "writers": "",
+    "stars": "Edward James Olmos, Mary McDonnell, Katee Sackhoff",
+    "topCast": "Edward James Olmos, Mary McDonnell, Katee Sackhoff, Jamie Bamber",
+    "budget": "USD 14,000,000",
+    "openingWeekendGross": "",
+    "lifetimeGross": "",
+    "worldwideGross": "",
+    "filmingLocations": "Horseshoe Bay, West Vancouver, British Columbia, Canada",
+    "spokenLanguages": "English",
+    "soundMix": "Dolby Digital",
+    "aspectRatio": "16:9 HD",
+    "color": "Color",
+    "awardWins": 5,
+    "awardNominations": 7,
+    "titleType": "TV Mini Series",
+    "isSeries": true,
+    "isEpisode": false,
+    "isAdult": false,
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 191,
@@ -6661,8 +6661,8 @@
     "certificate": "TV-PG",
     "keywords": "park, raccoon, best friend, friend, friendship",
     "countriesOfOrigin": "US",
-    "meterRanking": "911",
-    "meterRankChange": "UP 36",
+    "meterRanking": "886",
+    "meterRankChange": "UP 25",
     "directors": "",
     "writers": "",
     "stars": "J.G. Quintel, William Salyers, Sam Marin",
@@ -6682,7 +6682,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 192,
@@ -6696,8 +6696,8 @@
     "certificate": "T",
     "keywords": "supernatural power, superhero, dragon ball, based on manga, anime adaptation",
     "countriesOfOrigin": "JP",
-    "meterRanking": "2621",
-    "meterRankChange": "DOWN 469",
+    "meterRanking": "2264",
+    "meterRankChange": "UP 357",
     "directors": "",
     "writers": "",
     "stars": "Masako Nozawa, Joji Yanami, Hiromi Tsuru",
@@ -6717,7 +6717,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 193,
@@ -6731,8 +6731,8 @@
     "certificate": "TV-14",
     "keywords": "adult swim, venture, campy, mature animation, brutality",
     "countriesOfOrigin": "US",
-    "meterRanking": "1814",
-    "meterRankChange": "UP 580",
+    "meterRanking": "2025",
+    "meterRankChange": "DOWN 211",
     "directors": "",
     "writers": "",
     "stars": "Christopher McCulloch, James Urbaniak, Doc Hammer",
@@ -6752,7 +6752,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 194,
@@ -6766,8 +6766,8 @@
     "certificate": "TV-PG",
     "keywords": "shared universe, dc animated universe, superhero, cartoon network, supernatural power",
     "countriesOfOrigin": "US",
-    "meterRanking": "1952",
-    "meterRankChange": "DOWN 259",
+    "meterRanking": "1888",
+    "meterRankChange": "UP 64",
     "directors": "",
     "writers": "",
     "stars": "Carl Lumbly, Phil LaMarr, Michael Rosenbaum",
@@ -6787,7 +6787,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 195,
@@ -6801,8 +6801,8 @@
     "certificate": "TV-MA",
     "keywords": "vampire, nudity, gay, gay subtext, gay protagonist",
     "countriesOfOrigin": "US",
-    "meterRanking": "333",
-    "meterRankChange": "UP 75",
+    "meterRanking": "335",
+    "meterRankChange": "DOWN 2",
     "directors": "",
     "writers": "",
     "stars": "Kayvan Novak, Matt Berry, Natasia Demetriou",
@@ -6822,7 +6822,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 196,
@@ -6836,8 +6836,8 @@
     "certificate": "TV-PG",
     "keywords": "sequel, british government, british politics, bureaucrat, bureaucracy",
     "countriesOfOrigin": "GB",
-    "meterRanking": "2985",
-    "meterRankChange": "UP 1527",
+    "meterRanking": "3952",
+    "meterRankChange": "DOWN 967",
     "directors": "",
     "writers": "",
     "stars": "Paul Eddington, Nigel Hawthorne, Derek Fowlds",
@@ -6857,7 +6857,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 197,
@@ -6871,8 +6871,8 @@
     "certificate": "TV-MA",
     "keywords": "squirrel, honorable death, 1600s, profanity, strong language",
     "countriesOfOrigin": "JP",
-    "meterRanking": "1826",
-    "meterRankChange": "DOWN 383",
+    "meterRanking": "1436",
+    "meterRankChange": "UP 390",
     "directors": "",
     "writers": "",
     "stars": "Kazuya Nakai, Ginpei Sato, Ayako Kawasumi",
@@ -6892,7 +6892,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 198,
@@ -6906,8 +6906,8 @@
     "certificate": "TV-14",
     "keywords": "supernatural power, dragon ball, mature animation, anime animation, superhero action",
     "countriesOfOrigin": "JP",
-    "meterRanking": "1736",
-    "meterRankChange": "DOWN 12",
+    "meterRanking": "1823",
+    "meterRankChange": "DOWN 87",
     "directors": "",
     "writers": "",
     "stars": "Brice Armstrong, Steve Olson, Stephanie Nadolny",
@@ -6927,7 +6927,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 199,
@@ -6941,8 +6941,8 @@
     "certificate": "TV-PG",
     "keywords": "sexy alien, superhero action, based on comic book, superhero team, superhero",
     "countriesOfOrigin": "US",
-    "meterRanking": "1713",
-    "meterRankChange": "DOWN 216",
+    "meterRanking": "1794",
+    "meterRankChange": "DOWN 81",
     "directors": "",
     "writers": "",
     "stars": "Nolan North, Danica McKellar, Jesse McCartney",
@@ -6962,7 +6962,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 200,
@@ -6976,8 +6976,8 @@
     "certificate": "TV-MA",
     "keywords": "haunted house, ghost, lesbian, old dark house, male female twins",
     "countriesOfOrigin": "US",
-    "meterRanking": "284",
-    "meterRankChange": "DOWN 7",
+    "meterRanking": "340",
+    "meterRankChange": "DOWN 56",
     "directors": "",
     "writers": "",
     "stars": "Michiel Huisman, Carla Gugino, Henry Thomas",
@@ -6997,45 +6997,10 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 201,
-    "name": "Detectorists",
-    "IMDb Rating": 8.6,
-    "link": "https://www.imdb.com/title/tt4082744/",
-    "image": "https://m.media-amazon.com/images/M/MV5BNGRjYzhmOTgtMDNlNy00YjJlLWI1MDAtMjAyMDRlMjE5OGNkXkEyXkFqcGc@._V1_.jpg",
-    "plot": "The lives of two eccentric metal detectorists, who spend their days plodding along ploughed tracks and open fields, hoping to disturb the tedium by unearthing the fortune of a lifetime.",
-    "genres": "Comedy",
-    "runtime": 0,
-    "certificate": "TV-14",
-    "keywords": "british comedy, archaeologist, metal detectorist, metal detector, friendship",
-    "countriesOfOrigin": "GB",
-    "meterRanking": "837",
-    "meterRankChange": "DOWN 44",
-    "directors": "",
-    "writers": "",
-    "stars": "Mackenzie Crook, Toby Jones, Rachael Stirling",
-    "topCast": "Mackenzie Crook, Toby Jones, Rachael Stirling, Pearce Quigley",
-    "budget": "",
-    "openingWeekendGross": "",
-    "lifetimeGross": "",
-    "worldwideGross": "",
-    "filmingLocations": "Framlingham, Suffolk, England, UK",
-    "spokenLanguages": "English",
-    "soundMix": "Stereo",
-    "aspectRatio": "16:9 HD",
-    "color": "Color",
-    "awardWins": 7,
-    "awardNominations": 8,
-    "titleType": "TV Series",
-    "isSeries": true,
-    "isEpisode": false,
-    "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
-  },
-  {
-    "Rank": 202,
     "name": "Kimetsu no Yaiba",
     "IMDb Rating": 8.5,
     "link": "https://www.imdb.com/title/tt9335498/",
@@ -7046,8 +7011,8 @@
     "certificate": "TV-MA",
     "keywords": "anime, demon slayer, death of family, abuse, crow",
     "countriesOfOrigin": "JP",
-    "meterRanking": "388",
-    "meterRankChange": "UP 7",
+    "meterRanking": "377",
+    "meterRankChange": "UP 11",
     "directors": "",
     "writers": "",
     "stars": "Natsuki Hanae, Zach Aguilar, Abby Trott",
@@ -7067,7 +7032,42 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
+  },
+  {
+    "Rank": 202,
+    "name": "Detectorists",
+    "IMDb Rating": 8.6,
+    "link": "https://www.imdb.com/title/tt4082744/",
+    "image": "https://m.media-amazon.com/images/M/MV5BNGRjYzhmOTgtMDNlNy00YjJlLWI1MDAtMjAyMDRlMjE5OGNkXkEyXkFqcGc@._V1_.jpg",
+    "plot": "The lives of two eccentric metal detectorists, who spend their days plodding along ploughed tracks and open fields, hoping to disturb the tedium by unearthing the fortune of a lifetime.",
+    "genres": "Comedy",
+    "runtime": 0,
+    "certificate": "TV-14",
+    "keywords": "british comedy, archaeologist, metal detectorist, metal detector, friendship",
+    "countriesOfOrigin": "GB",
+    "meterRanking": "874",
+    "meterRankChange": "DOWN 37",
+    "directors": "",
+    "writers": "",
+    "stars": "Mackenzie Crook, Toby Jones, Rachael Stirling",
+    "topCast": "Mackenzie Crook, Toby Jones, Rachael Stirling, Pearce Quigley",
+    "budget": "",
+    "openingWeekendGross": "",
+    "lifetimeGross": "",
+    "worldwideGross": "",
+    "filmingLocations": "Framlingham, Suffolk, England, UK",
+    "spokenLanguages": "English",
+    "soundMix": "Stereo",
+    "aspectRatio": "16:9 HD",
+    "color": "Color",
+    "awardWins": 7,
+    "awardNominations": 8,
+    "titleType": "TV Series",
+    "isSeries": true,
+    "isEpisode": false,
+    "isAdult": false,
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 203,
@@ -7081,8 +7081,8 @@
     "certificate": "TV-14",
     "keywords": "it support, on the spectrum, large corporation, nerd, female boss",
     "countriesOfOrigin": "GB",
-    "meterRanking": "733",
-    "meterRankChange": "UP 6",
+    "meterRanking": "742",
+    "meterRankChange": "DOWN 9",
     "directors": "",
     "writers": "",
     "stars": "Chris O'Dowd, Richard Ayoade, Katherine Parkinson",
@@ -7102,10 +7102,45 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 204,
+    "name": "Heated Rivalry",
+    "IMDb Rating": 8.7,
+    "link": "https://www.imdb.com/title/tt35495073/",
+    "image": "https://m.media-amazon.com/images/M/MV5BYzYwNTk5ODYtOGVmYS00Zjc4LTk5ZDYtMTM4ODQyN2Q0MTVkXkEyXkFqcGc@._V1_.jpg",
+    "plot": "Two rival hockey stars at the top of their game face an unexpected challenge when they develop feelings for each other, complicating their careers and the sport&apos;s expectations.",
+    "genres": "Drama, Romance, Sport",
+    "runtime": 0,
+    "certificate": "TV-MA",
+    "keywords": "gay athlete, male nudity, closeted homosexual, gay, gay protagonist",
+    "countriesOfOrigin": "CA",
+    "meterRanking": "208",
+    "meterRankChange": "DOWN 37",
+    "directors": "",
+    "writers": "",
+    "stars": "Hudson Williams, Fran\u00e7ois Arnaud, Connor Storrie",
+    "topCast": "Hudson Williams, Fran\u00e7ois Arnaud, Connor Storrie, Callan Potter",
+    "budget": "",
+    "openingWeekendGross": "USD 1,422,592",
+    "lifetimeGross": "USD 2,251,343",
+    "worldwideGross": "USD 2,727,055",
+    "filmingLocations": "Guelph, Ontario, Canada",
+    "spokenLanguages": "English, Russian, French",
+    "soundMix": "",
+    "aspectRatio": "2.39 : 1",
+    "color": "Color",
+    "awardWins": 43,
+    "awardNominations": 26,
+    "titleType": "TV Series",
+    "isSeries": true,
+    "isEpisode": false,
+    "isAdult": false,
+    "last_updated": "2026-12-13T07:09:25.912281"
+  },
+  {
+    "Rank": 205,
     "name": "Rocket Boys",
     "IMDb Rating": 8.8,
     "link": "https://www.imdb.com/title/tt13868972/",
@@ -7116,8 +7151,8 @@
     "certificate": "",
     "keywords": "scientist, epic history, indian historical setting, indian history, contemporary historical setting",
     "countriesOfOrigin": "IN",
-    "meterRanking": "2642",
-    "meterRankChange": "UP 1559",
+    "meterRanking": "3248",
+    "meterRankChange": "DOWN 606",
     "directors": "",
     "writers": "",
     "stars": "Jim Sarbh, Saba Azad, Regena Cassandrra",
@@ -7137,42 +7172,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
-  },
-  {
-    "Rank": 205,
-    "name": "Heated Rivalry",
-    "IMDb Rating": 8.7,
-    "link": "https://www.imdb.com/title/tt35495073/",
-    "image": "https://m.media-amazon.com/images/M/MV5BYzYwNTk5ODYtOGVmYS00Zjc4LTk5ZDYtMTM4ODQyN2Q0MTVkXkEyXkFqcGc@._V1_.jpg",
-    "plot": "Two rival hockey stars at the top of their game face an unexpected challenge when they develop feelings for each other, complicating their careers and the sport&apos;s expectations.",
-    "genres": "Drama, Romance, Sport",
-    "runtime": 0,
-    "certificate": "TV-MA",
-    "keywords": "gay athlete, male nudity, closeted homosexual, gay, gay protagonist",
-    "countriesOfOrigin": "CA",
-    "meterRanking": "171",
-    "meterRankChange": "UP 44",
-    "directors": "",
-    "writers": "",
-    "stars": "Hudson Williams, Fran\u00e7ois Arnaud, Connor Storrie",
-    "topCast": "Hudson Williams, Fran\u00e7ois Arnaud, Connor Storrie, Callan Potter",
-    "budget": "",
-    "openingWeekendGross": "USD 1,422,592",
-    "lifetimeGross": "USD 2,220,853",
-    "worldwideGross": "USD 2,343,388",
-    "filmingLocations": "Guelph, Ontario, Canada",
-    "spokenLanguages": "English, Russian, French",
-    "soundMix": "",
-    "aspectRatio": "2.39 : 1",
-    "color": "Color",
-    "awardWins": 43,
-    "awardNominations": 26,
-    "titleType": "TV Series",
-    "isSeries": true,
-    "isEpisode": false,
-    "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 206,
@@ -7186,8 +7186,8 @@
     "certificate": "TV-MA",
     "keywords": "new zealand, new york city, deadpan, goofball, song",
     "countriesOfOrigin": "US",
-    "meterRanking": "1677",
-    "meterRankChange": "UP 674",
+    "meterRanking": "1693",
+    "meterRankChange": "DOWN 16",
     "directors": "",
     "writers": "",
     "stars": "Jemaine Clement, Bret McKenzie, Rhys Darby",
@@ -7207,7 +7207,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 207,
@@ -7221,8 +7221,8 @@
     "certificate": "TV-MA",
     "keywords": "yugoslavia, police, secret society, conspiracy, nudity",
     "countriesOfOrigin": "RS",
-    "meterRanking": "2302",
-    "meterRankChange": "UP 628",
+    "meterRanking": "1973",
+    "meterRankChange": "UP 329",
     "directors": "",
     "writers": "",
     "stars": "Dragan Bjelogrlic, Andrija Kuzmanovi\u0107, Goran Bogdan",
@@ -7242,7 +7242,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 208,
@@ -7256,8 +7256,8 @@
     "certificate": "TV-MA",
     "keywords": "hacking, social anxiety disorder, hacker, cyber thriller, anonymous",
     "countriesOfOrigin": "US",
-    "meterRanking": "204",
-    "meterRankChange": "UP 20",
+    "meterRanking": "158",
+    "meterRankChange": "UP 46",
     "directors": "",
     "writers": "",
     "stars": "Rami Malek, Christian Slater, Carly Chaikin",
@@ -7277,7 +7277,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 209,
@@ -7291,8 +7291,8 @@
     "certificate": "TV-Y7",
     "keywords": "samurai, sword, villain, quest, honor",
     "countriesOfOrigin": "US",
-    "meterRanking": "1437",
-    "meterRankChange": "DOWN 57",
+    "meterRanking": "1362",
+    "meterRankChange": "UP 75",
     "directors": "",
     "writers": "",
     "stars": "Phil LaMarr, Mako, Kevin Michael Richardson",
@@ -7312,7 +7312,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 210,
@@ -7326,8 +7326,8 @@
     "certificate": "TV-MA",
     "keywords": "northern ireland, catholic, teenager, 1990s, protestant",
     "countriesOfOrigin": "GB",
-    "meterRanking": "582",
-    "meterRankChange": "DOWN 3",
+    "meterRanking": "630",
+    "meterRankChange": "DOWN 48",
     "directors": "",
     "writers": "",
     "stars": "Saoirse-Monica Jackson, Louisa Harland, Tara Lynne O'Neill",
@@ -7347,7 +7347,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 211,
@@ -7361,8 +7361,8 @@
     "certificate": "TV-MA",
     "keywords": "british police, ex convict, grandmother grandson relationship, sister sister relationship, female protagonist",
     "countriesOfOrigin": "GB",
-    "meterRanking": "612",
-    "meterRankChange": "UP 29",
+    "meterRanking": "641",
+    "meterRankChange": "DOWN 29",
     "directors": "",
     "writers": "",
     "stars": "Sarah Lancashire, Siobhan Finneran, James Norton",
@@ -7382,7 +7382,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 212,
@@ -7396,8 +7396,8 @@
     "certificate": "TV-MA",
     "keywords": "espionage, spy, india pakistan relationship, terrorism, anti terrorism",
     "countriesOfOrigin": "IN",
-    "meterRanking": "1219",
-    "meterRankChange": "UP 209",
+    "meterRanking": "1232",
+    "meterRankChange": "DOWN 13",
     "directors": "",
     "writers": "",
     "stars": "Manoj Bajpayee, Samantha Ruth Prabhu, Priyamani",
@@ -7417,7 +7417,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 213,
@@ -7431,8 +7431,8 @@
     "certificate": "TV-MA",
     "keywords": "addiction, chess, 1960s, talented child, female protagonist",
     "countriesOfOrigin": "US",
-    "meterRanking": "445",
-    "meterRankChange": "UP 10",
+    "meterRanking": "425",
+    "meterRankChange": "UP 20",
     "directors": "",
     "writers": "",
     "stars": "Anya Taylor-Joy, Chloe Pirrie, Bill Camp",
@@ -7452,7 +7452,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 214,
@@ -7466,8 +7466,8 @@
     "certificate": "TV-14",
     "keywords": "anime, middle school, con man, psychic powers, based on manga",
     "countriesOfOrigin": "JP",
-    "meterRanking": "839",
-    "meterRankChange": "DOWN 39",
+    "meterRanking": "786",
+    "meterRankChange": "UP 53",
     "directors": "",
     "writers": "",
     "stars": "Setsuo Ito, Takahiro Sakurai, Miyu Irino",
@@ -7487,7 +7487,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 215,
@@ -7501,8 +7501,8 @@
     "certificate": "TV-14",
     "keywords": "sex, male rear nudity, male nudity, friendship, boyfriend girlfriend relationship",
     "countriesOfOrigin": "GB",
-    "meterRanking": "2425",
-    "meterRankChange": "DOWN 561",
+    "meterRanking": "1865",
+    "meterRankChange": "UP 560",
     "directors": "",
     "writers": "",
     "stars": "Jack Davenport, Gina Bellman, Sarah Alexander",
@@ -7522,7 +7522,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 216,
@@ -7536,8 +7536,8 @@
     "certificate": "TV-MA",
     "keywords": "sitcom comedy, british comedy, alan partridge character, cringe comedy, satire comedy",
     "countriesOfOrigin": "GB",
-    "meterRanking": "2962",
-    "meterRankChange": "UP 1000",
+    "meterRanking": "2886",
+    "meterRankChange": "UP 76",
     "directors": "",
     "writers": "",
     "stars": "Steve Coogan, Phil Cornwell, Simon Greenall",
@@ -7557,7 +7557,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 217,
@@ -7571,8 +7571,8 @@
     "certificate": "TV-14",
     "keywords": "prison, istanbul turkey, offscreen rape, son, violence",
     "countriesOfOrigin": "TR",
-    "meterRanking": "3113",
-    "meterRankChange": "DOWN 936",
+    "meterRanking": "2193",
+    "meterRankChange": "UP 920",
     "directors": "",
     "writers": "",
     "stars": "Kenan Imirzalioglu, Cansu Dere, Yigit \u00d6zsener",
@@ -7592,7 +7592,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 218,
@@ -7606,8 +7606,8 @@
     "certificate": "TV-14",
     "keywords": "sword and sorcery fantasy, master disciple relationship, secret, soul transmigration, body swap",
     "countriesOfOrigin": "KR",
-    "meterRanking": "1027",
-    "meterRankChange": "DOWN 41",
+    "meterRanking": "1046",
+    "meterRankChange": "DOWN 19",
     "directors": "",
     "writers": "",
     "stars": "Lee Jae-wook, Hwang Min-hyun, Yoo Joon-sang",
@@ -7627,7 +7627,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 219,
@@ -7641,8 +7641,8 @@
     "certificate": "TV-MA",
     "keywords": "based on manga, fight, 2d animation, martial arts, exorcism",
     "countriesOfOrigin": "JP",
-    "meterRanking": "178",
-    "meterRankChange": "UP 18",
+    "meterRanking": "180",
+    "meterRankChange": "DOWN 2",
     "directors": "",
     "writers": "",
     "stars": "Jun'ya Enoki, Adam McArthur, Yuma Uchida",
@@ -7656,13 +7656,13 @@
     "soundMix": "Dolby Digital",
     "aspectRatio": "",
     "color": "Color",
-    "awardWins": 33,
+    "awardWins": 34,
     "awardNominations": 43,
     "titleType": "TV Series",
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 220,
@@ -7676,8 +7676,8 @@
     "certificate": "TV-PG",
     "keywords": "travel, motorcycle, journey, riding a motorcycle, kyiv ukraine",
     "countriesOfOrigin": "GB",
-    "meterRanking": "3192",
-    "meterRankChange": "UP 2404",
+    "meterRanking": "3753",
+    "meterRankChange": "DOWN 561",
     "directors": "",
     "writers": "",
     "stars": "Ewan McGregor, Charley Boorman, David Alexanian",
@@ -7697,7 +7697,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 221,
@@ -7711,8 +7711,8 @@
     "certificate": "TV-PG",
     "keywords": "countryside, 1930s, veterinarian, rural setting, cow",
     "countriesOfOrigin": "GB",
-    "meterRanking": "478",
-    "meterRankChange": "UP 17",
+    "meterRanking": "402",
+    "meterRankChange": "UP 76",
     "directors": "",
     "writers": "",
     "stars": "Rachel Shenton, Nicholas Ralph, Samuel West",
@@ -7732,7 +7732,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 222,
@@ -7746,8 +7746,8 @@
     "certificate": "TV-MA",
     "keywords": "surrealism, gore, identity, multiple realities, dream sequence",
     "countriesOfOrigin": "US",
-    "meterRanking": "480",
-    "meterRankChange": "UP 3",
+    "meterRanking": "468",
+    "meterRankChange": "UP 12",
     "directors": "",
     "writers": "",
     "stars": "Kyle MacLachlan, Sheryl Lee, Michael Horse",
@@ -7767,7 +7767,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 223,
@@ -7781,8 +7781,8 @@
     "certificate": "TV-14",
     "keywords": "small town, police corruption, justice system, archive footage, bias",
     "countriesOfOrigin": "US",
-    "meterRanking": "3023",
-    "meterRankChange": "UP 385",
+    "meterRanking": "2581",
+    "meterRankChange": "UP 442",
     "directors": "",
     "writers": "",
     "stars": "Steven Avery, Dolores Avery, Allan Avery",
@@ -7802,7 +7802,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 224,
@@ -7817,7 +7817,7 @@
     "keywords": "biker, motorcycle, gun running, irish mob, arms trafficking",
     "countriesOfOrigin": "US",
     "meterRanking": "181",
-    "meterRankChange": "UP 8",
+    "meterRankChange": "FLAT 0",
     "directors": "",
     "writers": "",
     "stars": "Charlie Hunnam, Katey Sagal, Mark Boone Junior",
@@ -7837,7 +7837,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 225,
@@ -7851,8 +7851,8 @@
     "certificate": "Approved",
     "keywords": "suicide, tv mini series, anime animation, hand drawn animation, based on manga",
     "countriesOfOrigin": "JP",
-    "meterRanking": "1292",
-    "meterRankChange": "DOWN 6",
+    "meterRanking": "1242",
+    "meterRankChange": "UP 50",
     "directors": "",
     "writers": "",
     "stars": "Kurumi Mamiya, Reina Ueda, Konomi Kohara",
@@ -7872,7 +7872,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 226,
@@ -7886,8 +7886,8 @@
     "certificate": "TV-MA",
     "keywords": "samurai, anachronism, male full frontal nudity, alien invasion, shinsengumi",
     "countriesOfOrigin": "JP",
-    "meterRanking": "743",
-    "meterRankChange": "DOWN 60",
+    "meterRanking": "670",
+    "meterRankChange": "UP 73",
     "directors": "",
     "writers": "",
     "stars": "Tomokazu Sugita, Daisuke Sakaguchi, Rie Kugimiya",
@@ -7907,7 +7907,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 227,
@@ -7921,8 +7921,8 @@
     "certificate": "TV-14",
     "keywords": "domestic comedy, sitcom comedy, quirky comedy, 1990s, 21st century",
     "countriesOfOrigin": "GB",
-    "meterRanking": "2671",
-    "meterRankChange": "DOWN 777",
+    "meterRanking": "1783",
+    "meterRankChange": "UP 888",
     "directors": "",
     "writers": "",
     "stars": "Simon Pegg, Jessica Hynes, Julia Deakin",
@@ -7942,7 +7942,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 228,
@@ -7956,8 +7956,8 @@
     "certificate": "TV-PG",
     "keywords": "improvisational comedy, sketch comedy, sketch, vignette, skit",
     "countriesOfOrigin": "US",
-    "meterRanking": "2380",
-    "meterRankChange": "UP 767",
+    "meterRanking": "2860",
+    "meterRankChange": "DOWN 480",
     "directors": "",
     "writers": "",
     "stars": "Drew Carey, Ryan Stiles, Colin Mochrie",
@@ -7977,7 +7977,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 229,
@@ -7991,8 +7991,8 @@
     "certificate": "TV-14",
     "keywords": "time travel sci fi, time travel, double life, k drama, youth",
     "countriesOfOrigin": "KR",
-    "meterRanking": "1485",
-    "meterRankChange": "UP 13",
+    "meterRanking": "1429",
+    "meterRankChange": "UP 56",
     "directors": "",
     "writers": "",
     "stars": "Seol In-ah, Ryeoun, Lee Su-Chan",
@@ -8012,7 +8012,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 230,
@@ -8026,8 +8026,8 @@
     "certificate": "TV-MA",
     "keywords": "loneliness, existentialism, nihilism, freudian psychoanalysis, father son relationship",
     "countriesOfOrigin": "JP",
-    "meterRanking": "736",
-    "meterRankChange": "DOWN 42",
+    "meterRanking": "725",
+    "meterRankChange": "UP 11",
     "directors": "",
     "writers": "",
     "stars": "Megumi Ogata, Megumi Hayashibara, Kotono Mitsuishi",
@@ -8047,7 +8047,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 231,
@@ -8061,8 +8061,8 @@
     "certificate": "TV-14",
     "keywords": "hidden camera reality tv, 2010s, 2020s, 21st century, cringe comedy",
     "countriesOfOrigin": "US",
-    "meterRanking": "2237",
-    "meterRankChange": "DOWN 294",
+    "meterRanking": "2551",
+    "meterRankChange": "DOWN 314",
     "directors": "",
     "writers": "",
     "stars": "James Murray, Brian Quinn, Sal Vulcano",
@@ -8082,7 +8082,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 232,
@@ -8096,8 +8096,8 @@
     "certificate": "TV-PG",
     "keywords": "death of mother, pianist, child prodigy, friendship, violinist",
     "countriesOfOrigin": "JP",
-    "meterRanking": "1211",
-    "meterRankChange": "DOWN 77",
+    "meterRanking": "1226",
+    "meterRankChange": "DOWN 15",
     "directors": "",
     "writers": "",
     "stars": "Natsuki Hanae, Risa Taneda, Ayane Sakura",
@@ -8117,7 +8117,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 233,
@@ -8131,8 +8131,8 @@
     "certificate": "TV-PG",
     "keywords": "science, astrophysics, universe, astronomy, outer space",
     "countriesOfOrigin": "US",
-    "meterRanking": "3704",
-    "meterRankChange": "UP 327",
+    "meterRanking": "4130",
+    "meterRankChange": "DOWN 426",
     "directors": "",
     "writers": "",
     "stars": "Morgan Freeman, Sean Carroll, Michio Kaku",
@@ -8152,7 +8152,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 234,
@@ -8166,8 +8166,8 @@
     "certificate": "TV-14",
     "keywords": "british comedy, principal, three word title, teacher, indian",
     "countriesOfOrigin": "GB",
-    "meterRanking": "3127",
-    "meterRankChange": "DOWN 136",
+    "meterRanking": "3705",
+    "meterRankChange": "DOWN 578",
     "directors": "",
     "writers": "",
     "stars": "Barry Evans, George Camiller, Jacki Harding",
@@ -8187,7 +8187,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 235,
@@ -8201,8 +8201,8 @@
     "certificate": "TV-MA",
     "keywords": "friendship, 1950s, 1960s, student, naples italy",
     "countriesOfOrigin": "IT",
-    "meterRanking": "1340",
-    "meterRankChange": "DOWN 91",
+    "meterRanking": "1277",
+    "meterRankChange": "UP 63",
     "directors": "",
     "writers": "",
     "stars": "Alba Rohrwacher, Annarita Vitolo, Margherita Mazzucco",
@@ -8222,7 +8222,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 236,
@@ -8236,8 +8236,8 @@
     "certificate": "TV-MA",
     "keywords": "trailer park, poverty, group of friends, trailer home, pixelated nudity",
     "countriesOfOrigin": "CA",
-    "meterRanking": "1320",
-    "meterRankChange": "DOWN 220",
+    "meterRanking": "1110",
+    "meterRankChange": "UP 210",
     "directors": "",
     "writers": "",
     "stars": "John Paul Tremblay, Robb Wells, Mike Smith",
@@ -8257,7 +8257,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 237,
@@ -8271,8 +8271,8 @@
     "certificate": "TV-MA",
     "keywords": "violence, enhancement drug, corporate marketing, supernatural power, superhero versus superhero",
     "countriesOfOrigin": "US",
-    "meterRanking": "109",
-    "meterRankChange": "DOWN 2",
+    "meterRanking": "104",
+    "meterRankChange": "UP 5",
     "directors": "",
     "writers": "",
     "stars": "Karl Urban, Jack Quaid, Antony Starr",
@@ -8286,13 +8286,13 @@
     "soundMix": "Dolby Digital, Dolby Atmos",
     "aspectRatio": "2.39 : 1",
     "color": "Color",
-    "awardWins": 32,
-    "awardNominations": 121,
+    "awardWins": 33,
+    "awardNominations": 126,
     "titleType": "TV Series",
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 238,
@@ -8306,7 +8306,7 @@
     "certificate": "TV-MA",
     "keywords": "forename as series title, one word series title, finding love, dark comedy, life",
     "countriesOfOrigin": "US",
-    "meterRanking": "1994",
+    "meterRanking": "2155",
     "meterRankChange": "DOWN 161",
     "directors": "",
     "writers": "",
@@ -8327,7 +8327,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 239,
@@ -8341,8 +8341,8 @@
     "certificate": "TV-14",
     "keywords": "motel, gay relationship, small town, real life father and son playing father and son, siblings living together",
     "countriesOfOrigin": "CA",
-    "meterRanking": "272",
-    "meterRankChange": "UP 58",
+    "meterRanking": "318",
+    "meterRankChange": "DOWN 46",
     "directors": "",
     "writers": "",
     "stars": "Eugene Levy, Catherine O'Hara, Dan Levy",
@@ -8362,7 +8362,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 240,
@@ -8376,8 +8376,8 @@
     "certificate": "TV-PG",
     "keywords": "baking competition, baking bread, baker, food tasting, amateur",
     "countriesOfOrigin": "GB",
-    "meterRanking": "596",
-    "meterRankChange": "UP 110",
+    "meterRanking": "934",
+    "meterRankChange": "DOWN 338",
     "directors": "",
     "writers": "",
     "stars": "Paul Hollywood, Noel Fielding, Prue Leith",
@@ -8397,7 +8397,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 241,
@@ -8446,8 +8446,8 @@
     "certificate": "TV-MA",
     "keywords": "cringe comedy, office, mockumentary comedy, 21st century, workplace comedy",
     "countriesOfOrigin": "GB",
-    "meterRanking": "861",
-    "meterRankChange": "DOWN 51",
+    "meterRanking": "898",
+    "meterRankChange": "DOWN 37",
     "directors": "",
     "writers": "",
     "stars": "Ricky Gervais, Martin Freeman, Mackenzie Crook",
@@ -8467,7 +8467,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 243,
@@ -8481,8 +8481,8 @@
     "certificate": "TV-MA",
     "keywords": "ranch, native american, contemporary western, ranch owner, father son relationship",
     "countriesOfOrigin": "US",
-    "meterRanking": "69",
-    "meterRankChange": "UP 21",
+    "meterRanking": "90",
+    "meterRankChange": "DOWN 21",
     "directors": "",
     "writers": "",
     "stars": "Kevin Costner, Luke Grimes, Kelly Reilly",
@@ -8502,7 +8502,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 244,
@@ -8516,8 +8516,8 @@
     "certificate": "TV-MA",
     "keywords": "satire, topical humor, shock humor, politics, race relations",
     "countriesOfOrigin": "US",
-    "meterRanking": "1312",
-    "meterRankChange": "DOWN 188",
+    "meterRanking": "1068",
+    "meterRankChange": "UP 244",
     "directors": "",
     "writers": "",
     "stars": "Regina King, John Witherspoon, Gary Anthony Williams",
@@ -8537,45 +8537,10 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 245,
-    "name": "Brass Eye",
-    "IMDb Rating": 8.6,
-    "link": "https://www.imdb.com/title/tt0118273/",
-    "image": "https://m.media-amazon.com/images/M/MV5BOTFhMGE2OWEtY2JiYS00MmUwLWIwMzMtYWZmZjdlZWI3MDI2XkEyXkFqcGc@._V1_.jpg",
-    "plot": "Controversial spoof of current affairs television, and the role of celebrity in the UK.",
-    "genres": "Comedy",
-    "runtime": 0,
-    "certificate": "TV-MA",
-    "keywords": "body part in title, body part in series title, two word series title, two word title, satire comedy",
-    "countriesOfOrigin": "GB",
-    "meterRanking": "",
-    "meterRankChange": "",
-    "directors": "",
-    "writers": "",
-    "stars": "Christopher Morris, Mark Heap, Kevin Eldon",
-    "topCast": "Christopher Morris, Mark Heap, Kevin Eldon, Doon Mackichan",
-    "budget": "",
-    "openingWeekendGross": "",
-    "lifetimeGross": "",
-    "worldwideGross": "",
-    "filmingLocations": "",
-    "spokenLanguages": "English",
-    "soundMix": "Stereo",
-    "aspectRatio": "",
-    "color": "Color",
-    "awardWins": 0,
-    "awardNominations": 3,
-    "titleType": "TV Series",
-    "isSeries": true,
-    "isEpisode": false,
-    "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
-  },
-  {
-    "Rank": 246,
     "name": "JoJo no Kimy\u00f4 na B\u00f4ken",
     "IMDb Rating": 8.6,
     "link": "https://www.imdb.com/title/tt2359704/",
@@ -8586,8 +8551,8 @@
     "certificate": "TV-MA",
     "keywords": "based on manga, violence, gore, shounen, anime",
     "countriesOfOrigin": "JP",
-    "meterRanking": "225",
-    "meterRankChange": "UP 28",
+    "meterRanking": "234",
+    "meterRankChange": "DOWN 9",
     "directors": "",
     "writers": "",
     "stars": "David Vincent, Daisuke Ono, Matthew Mercer",
@@ -8607,7 +8572,42 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
+  },
+  {
+    "Rank": 246,
+    "name": "Brass Eye",
+    "IMDb Rating": 8.6,
+    "link": "https://www.imdb.com/title/tt0118273/",
+    "image": "https://m.media-amazon.com/images/M/MV5BOTFhMGE2OWEtY2JiYS00MmUwLWIwMzMtYWZmZjdlZWI3MDI2XkEyXkFqcGc@._V1_.jpg",
+    "plot": "Controversial spoof of current affairs television, and the role of celebrity in the UK.",
+    "genres": "Comedy",
+    "runtime": 0,
+    "certificate": "TV-MA",
+    "keywords": "body part in title, body part in series title, two word series title, two word title, satire comedy",
+    "countriesOfOrigin": "GB",
+    "meterRanking": "3189",
+    "meterRankChange": "UP 2665",
+    "directors": "",
+    "writers": "",
+    "stars": "Christopher Morris, Mark Heap, Kevin Eldon",
+    "topCast": "Christopher Morris, Mark Heap, Kevin Eldon, Doon Mackichan",
+    "budget": "",
+    "openingWeekendGross": "",
+    "lifetimeGross": "",
+    "worldwideGross": "",
+    "filmingLocations": "",
+    "spokenLanguages": "English",
+    "soundMix": "Stereo",
+    "aspectRatio": "",
+    "color": "Color",
+    "awardWins": 0,
+    "awardNominations": 3,
+    "titleType": "TV Series",
+    "isSeries": true,
+    "isEpisode": false,
+    "isAdult": false,
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 247,
@@ -8621,8 +8621,8 @@
     "certificate": "TV-14",
     "keywords": "asteroid belt, outer space, alien technology, spaceship, solar system",
     "countriesOfOrigin": "US",
-    "meterRanking": "218",
-    "meterRankChange": "UP 18",
+    "meterRanking": "242",
+    "meterRankChange": "DOWN 24",
     "directors": "",
     "writers": "",
     "stars": "Steven Strait, Dominique Tipper, Wes Chatham",
@@ -8642,7 +8642,7 @@
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 248,
@@ -8656,8 +8656,8 @@
     "certificate": "TV-14",
     "keywords": "world war two in britain, justice, detective chief superintendent, espionage, cold war",
     "countriesOfOrigin": "GB",
-    "meterRanking": "906",
-    "meterRankChange": "UP 78",
+    "meterRanking": "1059",
+    "meterRankChange": "DOWN 153",
     "directors": "",
     "writers": "",
     "stars": "Michael Kitchen, Honeysuckle Weeks, Anthony Howell",
@@ -8671,48 +8671,48 @@
     "soundMix": "Stereo",
     "aspectRatio": "1.78 : 1",
     "color": "Color",
-    "awardWins": 1,
+    "awardWins": 2,
     "awardNominations": 4,
     "titleType": "TV Series",
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-06T06:19:35.139570"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 249,
-    "name": "Rur\u00f4ni Kenshin: Meiji kenkaku romantan - Tsuioku-hen",
-    "IMDb Rating": 8.6,
-    "link": "https://www.imdb.com/title/tt0203082/",
-    "image": "https://m.media-amazon.com/images/M/MV5BOGNmMzUzOTItMjJjOC00MzMwLWJhMmQtNDE0NjFhNjM5YzhhXkEyXkFqcGc@._V1_.jpg",
-    "plot": "In the era of Japan&apos;s Meiji Restoration, an assassin regains his humanity.",
-    "genres": "Animation, Action, Adventure",
+    "name": "Mahabharat",
+    "IMDb Rating": 8.7,
+    "link": "https://www.imdb.com/title/tt3212600/",
+    "image": "https://m.media-amazon.com/images/M/MV5BYzM1MmNhMGQtNDliNy00ZDIwLTg1MDQtN2NjZjUyNTg2MGMxXkEyXkFqcGc@._V1_.jpg",
+    "plot": "The mother of all wars, the epitome of all rivalries, the cauldron of emotions, insecurities, jealousies, and power play - Mahabharat.",
+    "genres": "Drama, History, War",
     "runtime": 0,
-    "certificate": "TV-MA",
-    "keywords": "assassin, flashback, patriot, sacrifice, grief",
-    "countriesOfOrigin": "JP",
-    "meterRanking": "2645",
-    "meterRankChange": "UP 1385",
+    "certificate": "",
+    "keywords": "based on mahabharata, archery, kingdom, brother brother relationship, uncle nephew relationship",
+    "countriesOfOrigin": "IN",
+    "meterRanking": "2770",
+    "meterRankChange": "UP 501",
     "directors": "",
     "writers": "",
-    "stars": "Mayo Suzukaze, Junko Iwao, Nozomu Sasaki",
-    "topCast": "Mayo Suzukaze, Junko Iwao, Nozomu Sasaki, Masami Suzuki",
-    "budget": "",
+    "stars": "Saurabh Raj Jain, Shaheer Sheikh, Pooja Sharma",
+    "topCast": "Saurabh Raj Jain, Shaheer Sheikh, Pooja Sharma, Aham Sharma",
+    "budget": "INR 1,200,000,000",
     "openingWeekendGross": "",
     "lifetimeGross": "",
     "worldwideGross": "",
-    "filmingLocations": "",
-    "spokenLanguages": "Japanese",
-    "soundMix": "DTS, Dolby Digital",
-    "aspectRatio": "1.33 : 1",
+    "filmingLocations": "India",
+    "spokenLanguages": "Hindi",
+    "soundMix": "",
+    "aspectRatio": "",
     "color": "Color",
-    "awardWins": 0,
-    "awardNominations": 0,
-    "titleType": "TV Mini Series",
+    "awardWins": 10,
+    "awardNominations": 11,
+    "titleType": "TV Series",
     "isSeries": true,
     "isEpisode": false,
     "isAdult": false,
-    "last_updated": "2026-12-12T13:58:03.096178"
+    "last_updated": "2026-12-13T07:09:25.912281"
   },
   {
     "Rank": 250,
