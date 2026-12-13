@@ -28,7 +28,7 @@ jobs:
 
       - name: Install obscura
         run: |
-          curl -sL -o obscura.tar.gz "https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.2/obscura-x86_64-linux-stealth.tar.gz"
+          curl -sL -o obscura.tar.gz "https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-x86_64-linux-stealth.tar.gz"
           mkdir -p "$HOME/.local/obscura"
           tar xzf obscura.tar.gz -C "$HOME/.local/obscura"
           chmod +x "$HOME/.local/obscura/obscura" "$HOME/.local/obscura/obscura-worker"
