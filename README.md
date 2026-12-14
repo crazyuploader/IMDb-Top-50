@@ -2,7 +2,7 @@
 
 ## Original Medium Post: [Link](https://medium.com/@nishantsahoo/which-movie-should-i-watch-5c83a3c0f5b1)
 
-**Top IMDb Movies as of:** 2026-12-13
+**Top IMDb Movies as of:** 2026-12-14
 
 **IMDb Top 50 Movies Page:** [Link](https://www.imdb.com/search/title/?title_type=feature&release_date=2026-01-01,2026-12-31)
 
@@ -24,102 +24,102 @@
 
 ## IMDb Top 50 Movies List
 
-1. [The Man with the Bag](https://www.imdb.com/title/tt16995302/)
+1. [Bad Day](https://www.imdb.com/title/tt37593192/)
 
-2. [You Can See Everything](https://www.imdb.com/title/tt45368240/)
+2. [Avengers: Doomsday](https://www.imdb.com/title/tt21357150/)
 
-3. [The Hunger Games: Sunrise on the Reaping](https://www.imdb.com/title/tt32558705/)
+3. [The Man with the Bag](https://www.imdb.com/title/tt16995302/)
 
-4. [In a Holidaze](https://www.imdb.com/title/tt34691287/)
+4. [You Can See Everything](https://www.imdb.com/title/tt45368240/)
 
-5. [Avengers: Doomsday](https://www.imdb.com/title/tt21357150/)
+5. [Dune: Part Three](https://www.imdb.com/title/tt31378509/)
 
-6. [Clayface](https://www.imdb.com/title/tt34890576/)
+6. [Proxies](https://www.imdb.com/title/tt38973703/)
 
-7. [The Odyssey](https://www.imdb.com/title/tt33764258/)
+7. [The Hunger Games: Sunrise on the Reaping](https://www.imdb.com/title/tt32558705/)
 
-8. [The Mosquito Bowl](https://www.imdb.com/title/tt36413910/)
+8. [In a Holidaze](https://www.imdb.com/title/tt34691287/)
 
-9. [The Dog Stars](https://www.imdb.com/title/tt21285562/)
+9. [The Odyssey](https://www.imdb.com/title/tt33764258/)
 
-10. [The Further Mis-Adventures of Cliff Booth](https://www.imdb.com/title/tt36408401/)
+10. [Clayface](https://www.imdb.com/title/tt34890576/)
 
-11. [The Gallerist](https://www.imdb.com/title/tt34382912/)
+11. [Wildwood](https://www.imdb.com/title/tt2056785/)
 
-12. [Behemoth!](https://www.imdb.com/title/tt36415529/)
+12. [How to Rob a Bank](https://www.imdb.com/title/tt35866986/)
 
 13. [Spider-Man: Brand New Day](https://www.imdb.com/title/tt22084616/)
 
-14. [Violent Night 2](https://www.imdb.com/title/tt32432428/)
+14. [Practical Magic 2](https://www.imdb.com/title/tt32588798/)
 
-15. [Guarding Stars](https://www.imdb.com/title/tt6611324/)
+15. [Werwulf](https://www.imdb.com/title/tt35514120/)
 
-16. [Dune: Part Three](https://www.imdb.com/title/tt31378509/)
+16. [The Dog Stars](https://www.imdb.com/title/tt21285562/)
 
-17. [Focker In-Law](https://www.imdb.com/title/tt34966140/)
+17. [The Further Mis-Adventures of Cliff Booth](https://www.imdb.com/title/tt36408401/)
 
-18. [Clashing Through the Snow](https://www.imdb.com/title/tt39316936/)
+18. [Ebenezer](https://www.imdb.com/title/tt38773219/)
 
-19. [Whalefall](https://www.imdb.com/title/tt28535715/)
+19. [Zero A.D.: The Birth of Christ](https://www.imdb.com/title/tt34491649/)
 
-20. [Ebenezer](https://www.imdb.com/title/tt38773219/)
+20. [Guarding Stars](https://www.imdb.com/title/tt6611324/)
 
-21. [I Play Rocky](https://www.imdb.com/title/tt11995650/)
+21. [Project Hail Mary](https://www.imdb.com/title/tt12042730/)
 
-22. [Street Fighter](https://www.imdb.com/title/tt27419420/)
+22. [Resident Evil](https://www.imdb.com/title/tt35538033/)
 
-23. [The Hunchback, Soul of Paris](https://www.imdb.com/title/tt37267166/)
+23. [The Mosquito Bowl](https://www.imdb.com/title/tt36413910/)
 
-24. [Wild Horse Nine](https://www.imdb.com/title/tt15799564/)
+24. [I Play Rocky](https://www.imdb.com/title/tt11995650/)
 
-25. [La bola negra](https://www.imdb.com/title/tt35511966/)
+25. [Violent Night 2](https://www.imdb.com/title/tt32432428/)
 
-26. [Heart of the Beast](https://www.imdb.com/title/tt7526136/)
+26. [Behemoth!](https://www.imdb.com/title/tt36415529/)
 
-27. [Hexed](https://www.imdb.com/title/tt38077943/)
+27. [Wild Horse Nine](https://www.imdb.com/title/tt15799564/)
 
-28. [Steps](https://www.imdb.com/title/tt14413964/)
+28. [The Invite](https://www.imdb.com/title/tt14173636/)
 
-29. [Project Hail Mary](https://www.imdb.com/title/tt12042730/)
+29. [Heart of the Beast](https://www.imdb.com/title/tt7526136/)
 
-30. [Wicker](https://www.imdb.com/title/tt29611136/)
+30. [Focker In-Law](https://www.imdb.com/title/tt34966140/)
 
-31. [Breeder](https://www.imdb.com/title/tt9213874/)
+31. [Permafrost](https://www.imdb.com/title/tt39396318/)
 
-32. [Resident Evil](https://www.imdb.com/title/tt35538033/)
+32. [Digger](https://www.imdb.com/title/tt31450459/)
 
-33. [The End of Oak Street](https://www.imdb.com/title/tt27165187/)
+33. [La bola negra](https://www.imdb.com/title/tt35511966/)
 
-34. [The Invite](https://www.imdb.com/title/tt14173636/)
+34. [Clashing Through the Snow](https://www.imdb.com/title/tt39316936/)
 
-35. [I Want Your Sex](https://www.imdb.com/title/tt32332915/)
+35. [The Gallerist](https://www.imdb.com/title/tt34382912/)
 
-36. [Way of the Warrior Kid](https://www.imdb.com/title/tt32213169/)
+36. [Drummer Boy](https://www.imdb.com/title/tt10098420/)
 
-37. [Ramayana](https://www.imdb.com/title/tt27988879/)
+37. [The Debut](https://www.imdb.com/title/tt34718200/)
 
-38. [Primetime](https://www.imdb.com/title/tt34206385/)
+38. [Shelter](https://www.imdb.com/title/tt32357218/)
 
-39. [A Dog's Perfect Christmas](https://www.imdb.com/title/tt38515310/)
+39. [Street Fighter](https://www.imdb.com/title/tt27419420/)
 
-40. [Wildwood](https://www.imdb.com/title/tt2056785/)
+40. [The End of Oak Street](https://www.imdb.com/title/tt27165187/)
 
-41. [By Any Means](https://www.imdb.com/title/tt34379051/)
+41. [Breeder](https://www.imdb.com/title/tt9213874/)
 
-42. [Sense and Sensibility](https://www.imdb.com/title/tt13609648/)
+42. [Maatrubhumi: May War Rest in Peace](https://www.imdb.com/title/tt27610832/)
 
-43. [Paper Tiger](https://www.imdb.com/title/tt34385689/)
+43. [Wicker](https://www.imdb.com/title/tt29611136/)
 
-44. [Verity](https://www.imdb.com/title/tt32261958/)
+44. [A Dog's Perfect Christmas](https://www.imdb.com/title/tt38515310/)
 
-45. [The Social Reckoning](https://www.imdb.com/title/tt37510326/)
+45. [Whalefall](https://www.imdb.com/title/tt28535715/)
 
-46. [Pressure](https://www.imdb.com/title/tt32547691/)
+46. [Klara and the Sun](https://www.imdb.com/title/tt14371256/)
 
-47. [Club Kid](https://www.imdb.com/title/tt38058097/)
+47. [Primetime](https://www.imdb.com/title/tt34206385/)
 
-48. [Elsinore](https://www.imdb.com/title/tt37363222/)
+48. [Disclosure Day](https://www.imdb.com/title/tt15047880/)
 
-49. [Backrooms](https://www.imdb.com/title/tt26657236/)
+49. [Sense and Sensibility](https://www.imdb.com/title/tt13609648/)
 
-50. [Hope](https://www.imdb.com/title/tt27369017/)
+50. [Hexed](https://www.imdb.com/title/tt38077943/)
