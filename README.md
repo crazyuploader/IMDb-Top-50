@@ -2,7 +2,7 @@
 
 ## Original Medium Post: [Link](https://medium.com/@nishantsahoo/which-movie-should-i-watch-5c83a3c0f5b1)
 
-**Top IMDb Movies as of:** 2026-12-27
+**Top IMDb Movies as of:** 2026-12-28
 
 **IMDb Top 50 Movies Page:** [Link](https://www.imdb.com/search/title/?title_type=feature&release_date=2026-01-01,2026-12-31)
 
@@ -26,100 +26,100 @@
 
 1. [Avengers: Doomsday](https://www.imdb.com/title/tt21357150/)
 
-2. [Dune: Part Three](https://www.imdb.com/title/tt31378509/)
+2. [The Further Mis-Adventures of Cliff Booth](https://www.imdb.com/title/tt36408401/)
 
-3. [Ray Gunn](https://www.imdb.com/title/tt18270542/)
+3. [Werwulf](https://www.imdb.com/title/tt35514120/)
 
-4. [Proxies](https://www.imdb.com/title/tt38973703/)
+4. [Dune: Part Three](https://www.imdb.com/title/tt31378509/)
 
-5. [Bad Day](https://www.imdb.com/title/tt37593192/)
+5. [Ray Gunn](https://www.imdb.com/title/tt18270542/)
 
-6. [You Can See Everything](https://www.imdb.com/title/tt45368240/)
+6. [Jumanji: Open World](https://www.imdb.com/title/tt26735127/)
 
-7. [The Man with the Bag](https://www.imdb.com/title/tt16995302/)
+7. [Proxies](https://www.imdb.com/title/tt38973703/)
 
-8. [I Play Rocky](https://www.imdb.com/title/tt11995650/)
+8. [The Odyssey](https://www.imdb.com/title/tt33764258/)
 
-9. [The Odyssey](https://www.imdb.com/title/tt33764258/)
+9. [Ghost Soldier](https://www.imdb.com/title/tt38686316/)
 
-10. [The Hunger Games: Sunrise on the Reaping](https://www.imdb.com/title/tt32558705/)
+10. [King](https://www.imdb.com/title/tt28228084/)
 
-11. [Spider-Man: Brand New Day](https://www.imdb.com/title/tt22084616/)
+11. [Verity](https://www.imdb.com/title/tt32261958/)
 
-12. [Werwulf](https://www.imdb.com/title/tt35514120/)
+12. [You Can See Everything](https://www.imdb.com/title/tt45368240/)
 
-13. [Paper Tiger](https://www.imdb.com/title/tt34385689/)
+13. [The Man with the Bag](https://www.imdb.com/title/tt16995302/)
 
-14. [Ebenezer](https://www.imdb.com/title/tt38773219/)
+14. [I Play Rocky](https://www.imdb.com/title/tt11995650/)
 
-15. [Give Me Some Sugah](https://www.imdb.com/title/tt38884617/)
+15. [Heart of the Beast](https://www.imdb.com/title/tt7526136/)
 
-16. [In a Holidaze](https://www.imdb.com/title/tt34691287/)
+16. [Spider-Man: Brand New Day](https://www.imdb.com/title/tt22084616/)
 
-17. [Clayface](https://www.imdb.com/title/tt34890576/)
+17. [The Debut](https://www.imdb.com/title/tt34718200/)
 
-18. [Wildwood](https://www.imdb.com/title/tt2056785/)
+18. [Bad Day](https://www.imdb.com/title/tt37593192/)
 
-19. [The Only Living Pickpocket in New York](https://www.imdb.com/title/tt36482679/)
+19. [Project Hail Mary](https://www.imdb.com/title/tt12042730/)
 
-20. [Jumanji: Open World](https://www.imdb.com/title/tt26735127/)
+20. [The Hunger Games: Sunrise on the Reaping](https://www.imdb.com/title/tt32558705/)
 
-21. [Project Hail Mary](https://www.imdb.com/title/tt12042730/)
+21. [Ebenezer](https://www.imdb.com/title/tt38773219/)
 
-22. [The Further Mis-Adventures of Cliff Booth](https://www.imdb.com/title/tt36408401/)
+22. [Mr. Irrelevant](https://www.imdb.com/title/tt30093348/)
 
-23. [Zero A.D.: The Birth of Christ](https://www.imdb.com/title/tt34491649/)
+23. [Give Me Some Sugah](https://www.imdb.com/title/tt38884617/)
 
-24. [Guarding Stars](https://www.imdb.com/title/tt6611324/)
+24. [Wildwood](https://www.imdb.com/title/tt2056785/)
 
-25. [Resident Evil](https://www.imdb.com/title/tt35538033/)
+25. [Club Kid](https://www.imdb.com/title/tt38058097/)
 
-26. [Mr. Irrelevant](https://www.imdb.com/title/tt30093348/)
+26. [Resident Evil](https://www.imdb.com/title/tt35538033/)
 
-27. [The Dog Stars](https://www.imdb.com/title/tt21285562/)
+27. [Wild Horse Nine](https://www.imdb.com/title/tt15799564/)
 
-28. [Practical Magic 2](https://www.imdb.com/title/tt32588798/)
+28. [Clayface](https://www.imdb.com/title/tt34890576/)
 
-29. [Wild Horse Nine](https://www.imdb.com/title/tt15799564/)
+29. [Paper Tiger](https://www.imdb.com/title/tt34385689/)
 
 30. [The Invite](https://www.imdb.com/title/tt14173636/)
 
-31. [Heart of the Beast](https://www.imdb.com/title/tt7526136/)
+31. [Guarding Stars](https://www.imdb.com/title/tt6611324/)
 
-32. [Digger](https://www.imdb.com/title/tt31450459/)
+32. [In a Holidaze](https://www.imdb.com/title/tt34691287/)
 
-33. [How to Rob a Bank](https://www.imdb.com/title/tt35866986/)
+33. [A Dog's Perfect Christmas](https://www.imdb.com/title/tt38515310/)
 
-34. [La bola negra](https://www.imdb.com/title/tt35511966/)
+34. [The Only Living Pickpocket in New York](https://www.imdb.com/title/tt36482679/)
 
-35. [A Dog's Perfect Christmas](https://www.imdb.com/title/tt38515310/)
+35. [Digger](https://www.imdb.com/title/tt31450459/)
 
-36. [Clashing Through the Snow](https://www.imdb.com/title/tt39316936/)
+36. [Artificial](https://www.imdb.com/title/tt37171180/)
 
-37. [The Debut](https://www.imdb.com/title/tt34718200/)
+37. [The Dog Stars](https://www.imdb.com/title/tt21285562/)
 
-38. [The Mosquito Bowl](https://www.imdb.com/title/tt36413910/)
+38. [Coyote vs. Acme](https://www.imdb.com/title/tt1756855/)
 
-39. [Violent Night 2](https://www.imdb.com/title/tt32432428/)
+39. [Michael](https://www.imdb.com/title/tt11378946/)
 
-40. [Focker In-Law](https://www.imdb.com/title/tt34966140/)
+40. [Practical Magic 2](https://www.imdb.com/title/tt32588798/)
 
-41. [Victorian Psycho](https://www.imdb.com/title/tt34374553/)
+41. [La bola negra](https://www.imdb.com/title/tt35511966/)
 
-42. [The End of Oak Street](https://www.imdb.com/title/tt27165187/)
+42. [Focker In-Law](https://www.imdb.com/title/tt34966140/)
 
-43. [Hope](https://www.imdb.com/title/tt27369017/)
+43. [Disclosure Day](https://www.imdb.com/title/tt15047880/)
 
-44. [Udta Teer](https://www.imdb.com/title/tt31806773/)
+44. [Backrooms](https://www.imdb.com/title/tt26657236/)
 
-45. [Drummer Boy](https://www.imdb.com/title/tt10098420/)
+45. [Wicker](https://www.imdb.com/title/tt29611136/)
 
-46. [Artificial](https://www.imdb.com/title/tt37171180/)
+46. [Primetime](https://www.imdb.com/title/tt34206385/)
 
-47. [Coyote vs. Acme](https://www.imdb.com/title/tt1756855/)
+47. [The End of Oak Street](https://www.imdb.com/title/tt27165187/)
 
-48. [Verity](https://www.imdb.com/title/tt32261958/)
+48. [The Mosquito Bowl](https://www.imdb.com/title/tt36413910/)
 
-49. [Backrooms](https://www.imdb.com/title/tt26657236/)
+49. [The Angry Birds Movie 3](https://www.imdb.com/title/tt32557122/)
 
-50. [Disclosure Day](https://www.imdb.com/title/tt15047880/)
+50. [Zero A.D.: The Birth of Christ](https://www.imdb.com/title/tt34491649/)
